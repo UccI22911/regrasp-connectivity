@@ -42,6 +42,25 @@ Paths below are relative to a materialized workspace, under `wrs/HuGroup_Qin/Reg
 
 Run historical entry points in a new independent workspace/output tree. Their original command-line interfaces and configuration files are retained; their old machine-specific dispatch/service commands are not the portable interface. A complete retraining campaign is more expensive than table regeneration and was not rerun as part of packaging.
 
+### Example: train a 10k-pose/20-grasp model in the independent workspace
+
+The original launcher defaults to a smaller historical smoke setting, so specify the released 10k/20-grasp flat data explicitly. Keep the output checkpoint outside the supplied model directory.
+
+```bash
+# Set W to the independent workspace created by fetch_assets/materialize.
+W=/absolute/path/to/regrasp-work
+P="$W/wrs/HuGroup_Qin/Regrasp_generation_project"
+WANDB_MODE=disabled PYTHONPATH="$W" python \
+  "$P/extra_experimenets/train_bottle_g5_contrastive_nll.py" \
+  --flat_data "$P/extra_experimenets/results/hardneg_data/bottle_flat_n10000_g20_fps0_se2ik_nll.pickle" \
+  --model_save_path /absolute/path/to/new-output/bottle-n10k-g20.pth \
+  --train_split 0.7 --val_split 0.1 --batch_size 1024 --num_epochs 100 \
+  --early_stop_patience 20 --temperature 0.5 --learning_rate 0.001 \
+  --weight_decay 0.0001 --seed 42
+```
+
+Use the corresponding object-named flat file to train another object. The example disables online experiment tracking; it does not require a tracking-service account. A retraining run is separate from evaluating the archived checkpoint.
+
 ## Motion experiment
 
 The full implementation is `r21_trajectory_g20_v1/worker.py`, with geometry, update, planning and v4 physical-acceptance routines in the same package. Read its released `SETUP.md` and the three original cohort manifests before use. Original results are separated into 40 initial, 40 extension registrations and 24 eligible additions. All 104 registrations, including 24 exclusions, remain preserved. The final analysis uses 80 eligible Cold and 53 common-initialization Warm query units.

@@ -2,7 +2,7 @@
 
 Code, model/data assets and recorded results for **Differentiable Shared-Grasp Connectivity Metric for Regrasp Object Pose Planning**, Liang Qin, Weiwei Wan and Kensuke Harada, accepted by IEEE Access (manuscript Access-2026-61567).
 
-[Project page and videos](https://ucci22911.github.io/) · [Versioned data/model downloads](https://github.com/UccI22911/regrasp-connectivity/releases/tag/v1.0.0) · [Reproduction guide](docs/REPRODUCIBILITY.md) · [Table-to-experiment map](docs/TABLES.md)
+[Project page and videos](https://ucci22911.github.io/) · [Versioned data/model downloads](https://github.com/UccI22911/regrasp-connectivity/releases/tag/v1.0.1) · [Reproduction guide](docs/REPRODUCIBILITY.md) · [Table-to-experiment map](docs/TABLES.md)
 
 The implementation learns single-pose grasp feasibility energies, composes them into shared-grasp connectivity scores, generates intermediate object poses, and verifies the resulting grasp connections. The generation experiments separate the score used to update candidates from the score used to select candidates for analytical checking. The motion experiment additionally performs IK, collision checking and RRT planning.
 

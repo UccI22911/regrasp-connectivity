@@ -42,6 +42,23 @@ Paths below are relative to a materialized workspace, under `wrs/HuGroup_Qin/Reg
 
 Run historical entry points in a new independent workspace/output tree. Their original command-line interfaces and configuration files are retained; their old machine-specific dispatch/service commands are not the portable interface. A complete retraining campaign is more expensive than table regeneration and was not rerun as part of packaging.
 
+### Run a retained placement-budget or cross-end-effector task
+
+The original worker depended on machine-wide source audits and post-run support-module names. `run_historical_task.py` supplies a separate operational initializer, output identity and in-memory relocation of absolute paths in pickle metadata. It directly calls the preserved `PaperFamilies.run_pose_budget` or `run_cross_ee` scientific routines. It never rewrites source input pickles or claims new output is an original frozen result.
+
+```bash
+python tools/run_historical_task.py --list-family pose_budget
+# Choose an exact task ID printed above. This example is included in the release:
+python tools/run_historical_task.py --workspace ../regrasp-work \
+  --task pose_budget_big_screwer_0014e54887dd --check-only
+python tools/run_historical_task.py --workspace ../regrasp-work \
+  --task pose_budget_big_screwer_0014e54887dd --device cuda:0 \
+  --out ../runs/pose-budget-task
+# --list-family cross_ee lists the separate end-effector task IDs.
+```
+
+`--check-only` verifies module/path dependencies without running formal queries. Full tasks retain their fixed candidates, updates, query seeds and analytical checks. Current historical-worker wrapper bytes and the support-module rename are explicitly identified in `provenance/historical_worker_sources.json`; their original source-override history is not presented as a recovered byte-identical earlier dispatcher. This release tests the adapter imports and path handling, not a repeat of the complete historical GPU campaign.
+
 ### Example: train a 10k-pose/20-grasp model in the independent workspace
 
 The original launcher defaults to a smaller historical smoke setting, so specify the released 10k/20-grasp flat data explicitly. Keep the output checkpoint outside the supplied model directory.

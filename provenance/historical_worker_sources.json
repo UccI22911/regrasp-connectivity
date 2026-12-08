@@ -1,0 +1,9 @@
+{
+  "scope": "Preserved current historical worker dependencies, including the post-run support-module rename; original source-overrides history remains separately archived. These wrappers do not represent recovered byte-identical copies of superseded missing orchestration scripts.",
+  "files": {
+    "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": "f9d8b07ceab6af5e261e8705c2142f55ba9f67fe97ba5bf273026a0fe121ba60",
+    "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701",
+    "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_portable_generation.py": "74614eb6d7efe4c99451abce5b0f2343b898e05d2ce3062babe1a90ac3a01320",
+    "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter/extra_exp/e5_cross_ee/support.py": "59388ac2cb21088c99e6cc599d97eedd95815c2f5d88644062860442597be3d0"
+  }
+}

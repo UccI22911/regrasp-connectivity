@@ -339,5 +339,9 @@
   "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": "a6465ac9f1d3e67c72e7092dd9a71441cf7cb83ff4344c30b6df75f80c69042c",
   "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_r21_rank_n123.py": "344c735639bf249499e039e1500b2784cb257fddc2e1bca437671e69bd3a68d2",
   "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_r21_rank_multistep.py": "2dfffbf0d56a07d6539f8e87adc2b87d803cca84b1b611879ae1be2ef0ae87d5",
-  "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_budget_multistep.py": "1bc80142debe75800fd79399eaf8832a6e78f10994543746413b79dd2d772055"
+  "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_budget_multistep.py": "1bc80142debe75800fd79399eaf8832a6e78f10994543746413b79dd2d772055",
+  "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": "f9d8b07ceab6af5e261e8705c2142f55ba9f67fe97ba5bf273026a0fe121ba60",
+  "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701",
+  "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_portable_generation.py": "74614eb6d7efe4c99451abce5b0f2343b898e05d2ce3062babe1a90ac3a01320",
+  "wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter/extra_exp/e5_cross_ee/support.py": "59388ac2cb21088c99e6cc599d97eedd95815c2f5d88644062860442597be3d0"
 }

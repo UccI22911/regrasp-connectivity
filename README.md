@@ -35,6 +35,8 @@ python tools/run_generation.py --workspace ../regrasp-work \
   --query bottle_q0000 --arm reg --device cuda:0 --search --out ../runs/bottle-search
 ```
 
+Historical placement-budget and cross-end-effector task families have a separate serial adapter, `tools/run_historical_task.py`, documented in the guide.
+
 The default is 20 grasps, 1000 candidates, ten native updates, and ordinary stable top-50 ranking followed by all 50 analytical checks. `--arm` selects `sum`, `reg`, `smax`, `jh`, `grad`, `noise`, or `initial`. `--device cpu` supports functional testing. Exact original CUDA output depends on the recorded GPU/PyTorch environment and random stream. Each run writes into a new output directory and does not launch the original cluster services. See the guide for training, historical diagnostics and motion experiments.
 
 ## What is preserved

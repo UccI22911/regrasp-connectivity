@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "frozen_scientific_files": 345,
+    "release_files": 469,
+    "registered_queries": 5443,
+    "cross_cells": 21772,
+    "N1_queries": 4758,
+    "checked_candidate_count_rows": 45562,
+    "final_method_queries": 16329,
+    "Cold_queries": 80,
+    "Warm_queries": 53,
+    "physical_data_level": "aggregate measurements only",
+    "input_files": 26663
+  }
+}

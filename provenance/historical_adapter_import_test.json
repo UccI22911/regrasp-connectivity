@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "families": [
+    "pose_budget",
+    "cross_ee"
+  ],
+  "scope": "module import and path initialization only; no formal query rerun"
+}

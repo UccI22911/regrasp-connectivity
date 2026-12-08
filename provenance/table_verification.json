@@ -1,0 +1,26 @@
+{
+  "numeric_cells_checked": 1563,
+  "cells_by_table": {
+    "1": 32,
+    "2": 99,
+    "3": 107,
+    "4": 46,
+    "5": 204,
+    "6": 405,
+    "7": 48,
+    "8": 81,
+    "9": 64,
+    "10": 32,
+    "11": 24,
+    "14": 40,
+    "15": 80,
+    "16": 48,
+    "17": 48,
+    "18": 22,
+    "12": 28,
+    "13": 155
+  },
+  "failures": [],
+  "bootstrap_from_released_queries": true,
+  "scope": "Numeric comparisons of retained publication cells plus 72-cell/ten-query structure for each supplementary matrix; Tables 1/8 saved evaluated summaries, Table18 physical aggregates"
+}

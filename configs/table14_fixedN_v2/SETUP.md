@@ -1,0 +1,13 @@
+# Table 14 fixed-horizon rerun, SSH only
+
+Authorized 2026-11-21. This is a new controlled experiment, not a replay or relabeling of the historical growing-horizon CSV. Original data and documents remain unchanged until the final audited results are reviewed.
+
+- Retain all 5443 common registered queries and their object, pair_id, endpoint indices and graph_N from table10_deduplicated.csv. No sampling, replacement or eligibility filtering. Eight objects and 17 nonempty object/horizon groups remain represented.
+- Optimize at fixed N=the registered graph_N for all three arms: primary J_seq (lambda=0), balanced J_seq^lambda (.5), and smooth maximum (alpha=1). Use the explicit paper-pairwise-qsum-v1 implementation. Freeze source and input SHA identities.
+- Original Table14 scientific budgets: model10k, canonical planning FPS20 grasps, B1000, K10, lr.3, noise.1, seed0 per arm, original native Langevin update and workspace. Identical initialization and RNG consumption must pass for all three arms. No prediction-gated early stopping. Keep all native initialization/history/final candidate arrays.
+- Common plain J_seq final-batch ranking, top50. Save all selected candidate indices and analytical Cmin counts. Per query S50=any(Cmin>0), S.V.=100*mean(Cmin>0), Zero=100*mean(Cmin==0), mean Cmin. S.V.+Zero=100. Gate-at-fixed-N is a separate prediction diagnostic, not a returned-query success rate. No RRT, no executed-motion claim.
+- Remote WRS-A6000 only. Reserve CPU0, MemAvailable12GiB and GPU4GiB. At most19 total workers, at most3 GPU generation workers using the existing trajectory GPU lease locks. CPU verification sets CUDA_VISIBLE_DEVICES empty. Resource exit75 retries without scientific failure classification. No older experiment is started or resumed.
+- New result root results/table14_fixedN_20261121_v2. Real preflight and full-budget smoke generation/verification precede formal launch. Smoke results never count toward formal completion. Every result binds manifest, objective version, source SHA and batch SHA. Remote final audit checks all paths/hashes, then binds summary, paired query-bootstrap analysis, decision and completion. Local pull retains all result arrays.
+- Paired analyses aggregate candidates within query. Preserve failed query outcomes and all object/N groups. No outcome-dependent selection or adjustment of weights, budgets or models.
+
+V2 corrects duplicate in-process objective-adapter installation found during initial smoke preparation. V1 was never formally launched. Its manifest and smoke artifacts remain separate and are excluded. V2 adds runtime assertions of each planner actual lambda/aggregation and reuses dependencies exactly once per process.

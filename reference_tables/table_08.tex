@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\caption{Composed vs.\ pairwise shared-grasp prediction on 2000 held-out pose pairs (\%, C/P).}
+\label{tab_composed_vs_pair}
+\setlength{\tabcolsep}{2pt}
+{\scriptsize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll*{4}{r@{\extracolsep{0pt}\kern.2em/\kern.2em}l@{\extracolsep{\fill}}}@{}}
+\toprule
+Obj. & Train size & \multicolumn{2}{c}{AUROC$\uparrow$} & \multicolumn{2}{c}{AP$\uparrow$} & \multicolumn{2}{c}{FPR$\downarrow$} & \multicolumn{2}{c}{FNR$\downarrow$} \\
+\midrule
+\multirow{3}{*}{Bt}
+ & \(100\%\) & \textbf{99.8} & 98.5 & \textbf{99.5} & 96.4 & \textbf{2.2} & 6.3 & \textbf{1.3} & 6.0\\
+ & \(70\%\) & \textbf{99.7} & 98.3 & \textbf{99.0} & 95.5 & \textbf{1.5} & 6.4 & \textbf{2.4} & 7.2\\
+ & \(40\%\) & \textbf{99.8} & 97.9 & \textbf{99.4} & 93.5 & \textbf{1.4} & 4.6 & \textbf{3.4} & 10.9\\
+\midrule
+\multirow{3}{*}{M}
+ & \(100\%\) & \textbf{99.9} & 99.8 & \textbf{99.8} & 99.7 & \textbf{1.1} & 3.0 & 1.1 & \textbf{0.9}\\
+ & \(70\%\) & \textbf{99.9} & 99.7 & \textbf{99.8} & 99.6 & \textbf{0.6} & 3.8 & 1.8 & \textbf{1.0}\\
+ & \(40\%\) & \textbf{99.9} & 99.4 & \textbf{99.8} & 99.2 & \textbf{1.0} & 2.6 & \textbf{1.6} & 5.4\\
+\midrule
+\multirow{3}{*}{Pd}
+ & \(100\%\) & \textbf{99.9} & \textbf{99.9} & 99.6 & \textbf{99.7} & 2.1 & \textbf{2.0} & \textbf{0.0} & 0.8\\
+ & \(70\%\) & \textbf{99.9} & 99.8 & \textbf{99.7} & 99.6 & \textbf{1.2} & 2.6 & 0.5 & \textbf{0.3}\\
+ & \(40\%\) & \textbf{99.9} & 99.8 & \textbf{99.6} & 99.4 & \textbf{1.4} & 2.6 & \textbf{0.2} & 0.6\\
+\bottomrule
+\end{tabular*}}
+\end{table}

@@ -1,0 +1,570 @@
+{
+  "manifest_id": "17f8b9eb1a639b4ea8b3957dc80d941f609963642e08a66fb09cd373d3c12750",
+  "input_summary_sha256": "fe92acc080a63feead629e1ffff988cada55031de3c95ef97b7a0e0ae6887012",
+  "query_paired": [
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": -0.3802947038397367,
+      "bootstrap95": [
+        -0.576982148978973,
+        -0.19531000962290967
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 9,
+      "mean_difference": -0.1360492765462115,
+      "bootstrap95": [
+        -0.2515261875898922,
+        -0.04661189111142438
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": 0.23179735948561153,
+      "bootstrap95": [
+        0.09678859566852901,
+        0.35672503246375514
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": -0.27389699462475003,
+      "bootstrap95": [
+        -0.42575425116860777,
+        -0.1284798403037953
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": -0.14592607440147953,
+      "bootstrap95": [
+        -0.2657966473237115,
+        -0.04784572111970264
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": 0.14743697205294992,
+      "bootstrap95": [
+        0.005864588886702321,
+        0.28964111255943553
+      ]
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 1,
+      "mean_difference": -0.2236261939477786,
+      "bootstrap95": null
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 1,
+      "mean_difference": -0.15621963341966083,
+      "bootstrap95": null
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 1,
+      "mean_difference": 0.11748302300536473,
+      "bootstrap95": null
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 1,
+      "common_success": 1,
+      "mean_difference": -0.2236261939477786,
+      "bootstrap95": null
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 1,
+      "common_success": 1,
+      "mean_difference": -0.15621963341966083,
+      "bootstrap95": null
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 1,
+      "common_success": 1,
+      "mean_difference": 0.11748302300536473,
+      "bootstrap95": null
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 8,
+      "mean_difference": -0.15243604567774474,
+      "bootstrap95": [
+        -0.384255761178909,
+        0.04369501552218441
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 8,
+      "mean_difference": -0.24104429462364044,
+      "bootstrap95": [
+        -0.3517973417029205,
+        -0.13749746461764928
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 8,
+      "mean_difference": 0.012916869013971932,
+      "bootstrap95": [
+        -0.07724466598379276,
+        0.10564225257517876
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 8,
+      "common_success": 8,
+      "mean_difference": -0.15005025352402312,
+      "bootstrap95": [
+        -0.38186996902518744,
+        0.04452138568893063
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 8,
+      "common_success": 8,
+      "mean_difference": -0.22165742321954465,
+      "bootstrap95": [
+        -0.34044598819681626,
+        -0.11461735392034808
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 8,
+      "common_success": 8,
+      "mean_difference": 0.016396852512848725,
+      "bootstrap95": [
+        -0.07542278382791721,
+        0.1084374079375863
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 9,
+      "mean_difference": -0.15655232589893495,
+      "bootstrap95": [
+        -0.28622890517591915,
+        -0.03200059028528289
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 9,
+      "mean_difference": -0.04288639333356454,
+      "bootstrap95": [
+        -0.0890492711959393,
+        0.0029034086566935725
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 9,
+      "mean_difference": 0.06043014193057439,
+      "bootstrap95": [
+        -0.04816020362248478,
+        0.16244236724503922
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": -0.15528764354341956,
+      "bootstrap95": [
+        -0.28149427139618366,
+        -0.03133506728632724
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": -0.04288639333356454,
+      "bootstrap95": [
+        -0.0890492711959393,
+        0.0029034086566935725
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": 0.08681104617151421,
+      "bootstrap95": [
+        -0.0009920588435506329,
+        0.17039313954353197
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 4,
+      "mean_difference": -0.05815815087173515,
+      "bootstrap95": [
+        -0.27931814069713856,
+        0.2533321985226916
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 4,
+      "mean_difference": -0.28118562145729636,
+      "bootstrap95": [
+        -0.8216337353917931,
+        0.06326616381009703
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 4,
+      "mean_difference": 0.3873531978236386,
+      "bootstrap95": [
+        -0.07379994390802136,
+        0.971137381647206
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 3,
+      "common_success": 3,
+      "mean_difference": 0.03134086265318192,
+      "bootstrap95": [
+        -0.18714392949763958,
+        0.38324398429110396
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 3,
+      "common_success": 3,
+      "mean_difference": 0.03726544276597051,
+      "bootstrap95": [
+        -0.11889139286929029,
+        0.2898556791085629
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 3,
+      "common_success": 3,
+      "mean_difference": -0.052153022005957984,
+      "bootstrap95": [
+        -0.09178877913705463,
+        -0.008859178201831241
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": -0.3289222296760546,
+      "bootstrap95": [
+        -0.5343708690317137,
+        -0.1320231329405401
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": -0.16225720460072124,
+      "bootstrap95": [
+        -0.28142408874792174,
+        -0.014387999689921509
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": 0.16462657393748747,
+      "bootstrap95": [
+        0.07851490900179288,
+        0.2699490591105517
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": -0.3289222296760546,
+      "bootstrap95": [
+        -0.5343708690317137,
+        -0.1320231329405401
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": -0.14044114862038623,
+      "bootstrap95": [
+        -0.2433892395617345,
+        -0.0015316020471285467
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": 0.16462657393748747,
+      "bootstrap95": [
+        0.07851490900179288,
+        0.2699490591105517
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 4,
+      "mean_difference": -0.8572586099978748,
+      "bootstrap95": [
+        -1.551090099699155,
+        -0.2693002443916656
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 4,
+      "mean_difference": -0.5631071737082353,
+      "bootstrap95": [
+        -0.9201761095047083,
+        -0.20603823791176223
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 4,
+      "mean_difference": 0.24679725502287664,
+      "bootstrap95": [
+        0.07152536091026507,
+        0.4220691491354882
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 4,
+      "common_success": 4,
+      "mean_difference": -0.6917284116425189,
+      "bootstrap95": [
+        -1.1220965084238008,
+        -0.246767909794761
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 4,
+      "common_success": 4,
+      "mean_difference": -0.9166587399320991,
+      "bootstrap95": [
+        -1.4153728347588679,
+        -0.4144272755327212
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 4,
+      "common_success": 4,
+      "mean_difference": 0.24679725502287664,
+      "bootstrap95": [
+        0.07152536091026507,
+        0.4220691491354882
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "n": 10,
+      "common_success": 9,
+      "mean_difference": -0.04241670909648384,
+      "bootstrap95": [
+        -0.23708313238655498,
+        0.11741912417689554
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": -0.2006092099122152,
+      "bootstrap95": [
+        -0.4548194391367531,
+        0.034159514717484664
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "n": 10,
+      "common_success": 10,
+      "mean_difference": 0.008927768050435648,
+      "bootstrap95": [
+        -0.14607173516646466,
+        0.14363730595683688
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": -0.007874965406301306,
+      "bootstrap95": [
+        -0.10476875751954176,
+        0.08108329660160568
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": -0.03758717252091036,
+      "bootstrap95": [
+        -0.2144846195389231,
+        0.11977344346915376
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "n": 9,
+      "common_success": 9,
+      "mean_difference": 0.031691613349178596,
+      "bootstrap95": [
+        -0.0487002301347301,
+        0.10418963968680023
+      ]
+    }
+  ],
+  "limitations": [
+    "Qualification screening is independent of method outcomes",
+    "Warm sample size may be below ten",
+    "Pair lengths use only common successes",
+    "Bootstrap by query; intervals exploratory"
+  ]
+}

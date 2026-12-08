@@ -1,0 +1,33 @@
+\begin{table}[!htbp]
+\centering
+\begin{threeparttable}
+\caption{\(\widetilde Q_{\mathrm{pair},m}\) vs.\ a 200-FPS reference on 2000 test pairs.}
+\label{tab_qpair_approx}
+{\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcccc@{\hspace{1.1em}}cccc}
+\toprule
+&& \multicolumn{4}{c}{MAE} & \multicolumn{4}{c}{\(\rho\)} \\
+\cmidrule(lr){3-6}\cmidrule(l){7-10}
+\(m\) & mode & Bt & M & P & Pd & Bt & M & P & Pd \\
+\midrule
+\multirow{2}{*}{25} & rand & 1.93 & 3.58 & 2.40 & 2.20 & 0.89 & 0.80 & 0.87 & 0.87 \\
+ & FPS & 1.42 & 1.30 & 2.24 & 1.73 & 0.94 & 0.96 & 0.87 & 0.90 \\
+\cmidrule(l){2-10}
+\multirow{2}{*}{50} & rand & 0.90 & 2.75 & 1.50 & 1.75 & 0.96 & 0.84 & 0.91 & 0.90 \\
+ & FPS & 0.64 & 0.96 & 1.31 & 0.58 & 0.98 & 0.98 & 0.95 & 0.99 \\
+\cmidrule(l){2-10}
+\multirow{2}{*}{100} & rand & 0.37 & 1.83 & 0.95 & 0.62 & 0.99 & 0.91 & 0.95 & 0.97 \\
+ & FPS & 0.29 & 0.68 & 0.57 & 0.50 & 0.99 & 0.98 & 0.99 & 0.99 \\
+\cmidrule(l){2-10}
+\multirow{2}{*}{200} & rand & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 & 1.00 & 1.00 & 1.00 \\
+ & FPS & 0.00 & 0.00 & 0.00 & 0.00 & 1.00 & 1.00 & 1.00 & 1.00 \\
+\bottomrule
+\end{tabular*}}
+\begin{tablenotes}
+\footnotesize
+\item[Note 1] rand: uniform random subset of \(G_{\mathrm{ref}}\).
+\item[Note 2] FPS: farthest-point subset of \(G_{\mathrm{ref}}\).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

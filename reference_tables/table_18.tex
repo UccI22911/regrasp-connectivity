@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\caption{Physical trials for two selected Bottle tasks.}
+\label{tab_physical_trials}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{\extracolsep{0pt}\kern.2em/\kern.2em}l@{\extracolsep{\fill}}cccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{E2E Succ.} & $t_{\mathrm{exe}}$ (s)
+& No ret. & Pick fail & Place fail & Pos. (mm) & Yaw ($^\circ$) \\
+\midrule
+$N{=}1$ & 9 & 10 & $22.6\pm3.8$ & 0 & 1 & 0 & $3.4\pm1.2$ & $2.1\pm0.8$\\
+$N{=}2$ & 5 & 10 & $39.4\pm5.2$ & 3 & 1 & 1 & $5.1\pm1.8$ & $3.4\pm1.3$\\
+\midrule
+All & 14 & 20 & --- & 3 & 2 & 1 & --- & ---\\
+\bottomrule
+\end{tabular*}
+\begin{tablenotes}
+\footnotesize
+\item[Note 1] $t_{\mathrm{exe}}$: mean $\pm$ sample s.d. over successful trials. Planning time is excluded.
+\item[Note 2] No ret.: no planned sequence was returned, so the attempt was not executed. Failure categories are mutually exclusive and, with successes, cover all attempts.
+\item[Note 3] All planned RRT trajectories were collision checked.
+\item[Note 4] Pos./Yaw: planar translation and yaw after the last place, mean $\pm$ sample s.d. over successful trials.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

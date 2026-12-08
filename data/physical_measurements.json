@@ -1,0 +1,33 @@
+{
+  "level": "saved aggregate measurements; individual trial ledger unavailable",
+  "rows": [
+    {
+      "N": 1,
+      "attempts": 10,
+      "successes": 9,
+      "execution_seconds_mean": 22.6,
+      "execution_seconds_sd": 3.8,
+      "no_return": 0,
+      "pick_fail": 1,
+      "place_fail": 0,
+      "position_mm_mean": 3.4,
+      "position_mm_sd": 1.2,
+      "yaw_deg_mean": 2.1,
+      "yaw_deg_sd": 0.8
+    },
+    {
+      "N": 2,
+      "attempts": 10,
+      "successes": 5,
+      "execution_seconds_mean": 39.4,
+      "execution_seconds_sd": 5.2,
+      "no_return": 3,
+      "pick_fail": 1,
+      "place_fail": 1,
+      "position_mm_mean": 5.1,
+      "position_mm_sd": 1.8,
+      "yaw_deg_mean": 3.4,
+      "yaw_deg_sd": 1.3
+    }
+  ]
+}

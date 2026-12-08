@@ -1,0 +1,16 @@
+{
+  "manifest_id": "e3260ddf7ff7c283823bc4d4b05f68b4b0b8cc50668fde7ba16417a60c56b860",
+  "final_audit_pass": true,
+  "queries": 5443,
+  "method_queries": 16329,
+  "summary_sha256": "d98056ef01fc0a342fa19cee41ba885388ae72291d8958b099b1ff8a2f4cba61",
+  "analysis_sha256": "3f774db079c720d8dcb18ac0476c6fe5819d763c3615696aba7d0373cca74d56",
+  "decision_sha256": "cd96f43dd3eeada9b63514a83659550770931bacbadd3d3332ff47a6624dda18",
+  "query_outcomes_sha256": "58816895655b1dc3dfd5750a0ae868063128e7cf323b44c97200e4df7cae4bea",
+  "stage_work_sha256": "e90c228c0930d9e5134c9b553ef815b865b7997bafffe143a9d3b4f8646bdc99",
+  "host_audits": {
+    "local": "f404a807a587b58e3c05839cd43c92f56976022b50673f0b9734ea312f7392ba",
+    "remote": "ed207afdf9fdd413235c4ae9112a945640a0d7a25c81368479e4d118439f2ef9"
+  },
+  "utc": "2026-11-22T03:54:04.211060+00:00"
+}

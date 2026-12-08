@@ -1,0 +1,72 @@
+{
+  "tag": "v1.0.0",
+  "repository": "UccI22911/regrasp-connectivity",
+  "assets": [
+    {
+      "name": "inputs-models-v1.tar.gz",
+      "size": 597375378,
+      "sha256": "576623d6e77823f183e922c140a60e81379a44855383033c0a234ab368ce50bf",
+      "members": 26663
+    },
+    {
+      "name": "wrs-runtime-v1.tar.gz",
+      "size": 97858421,
+      "sha256": "da358c94e3672acd0ad917f262d396375719e7f0d3e11b640d211eeb0bbcd78c",
+      "members": 984
+    },
+    {
+      "name": "r21_trajectory_g20_20261119_v1.tar.gz",
+      "size": 877397095,
+      "sha256": "9e6e5d987dcceb99adfd1c1593ddc569df50675a886324527072fca40e2e879c",
+      "members": 405432
+    },
+    {
+      "name": "r21_trajectory_g20_n10_extension_20261119_v1.tar.gz",
+      "size": 762935272,
+      "sha256": "fb93dee33c19ecf0ccac32dc87df2f0a53a3fa24702fca82591a6339ca71060a",
+      "members": 387705
+    },
+    {
+      "name": "r21_trajectory_valid10_20261120_v1.tar.gz",
+      "size": 1039703018,
+      "sha256": "99200c6cebcdcf56eb45134bee2815e3fc424e74efd3a48f8b06632ae2a2f2c0",
+      "members": 413793
+    },
+    {
+      "name": "generation_controls_20261121_v1.tar.gz",
+      "size": 1717700397,
+      "sha256": "5ac05d48c1fc30de7da98dc58f860062a17317a38e3958f2ee591d095b4d26d5",
+      "members": 78235
+    },
+    {
+      "name": "verified_horizon_20261122_v1.tar.gz",
+      "size": 431667915,
+      "sha256": "e666d6e4eae6c93daf8444a8565f789e403fe578011f51694aa844068110fe46",
+      "members": 60256
+    },
+    {
+      "name": "truncated_control_20261122_v1.tar.gz",
+      "size": 728987905,
+      "sha256": "ad92d1724b2d20c76fd5be64e4c224594d8c8226041ea8be4e82fcf7ebaab023",
+      "members": 47596
+    },
+    {
+      "name": "truncated_horizon_20261123_v1.tar.gz",
+      "size": 192761062,
+      "sha256": "67c2dbe1abf9787badc3557f42fd2d275abe9f09cd5650f2b91c077d0a3c7263",
+      "members": 6866
+    },
+    {
+      "name": "table14_fixedN_20261121_v2-part1.tar.gz",
+      "size": 1451146937,
+      "sha256": "39e2af52c0c018d3be282d81d99d6772a05ba63b462ba330d1ea11b226451c0b",
+      "members": 19190
+    },
+    {
+      "name": "table14_fixedN_20261121_v2-part2.tar.gz",
+      "size": 1539402090,
+      "sha256": "750290ff41384605da28ba745dfc145b40e6a4ac03c15fc644e87e02535f788c",
+      "members": 24368
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "manifest_id": "e2ca25feafba4f1f38d4cadd565e4cd251b52c89ad4e98c592ca17f8d9b254a7",
+  "utc": "2026-11-20T06:58:04.178672+00:00",
+  "registered_queries": 40,
+  "complete_queries": 40,
+  "eligible_complete_queries": 29,
+  "excluded": [
+    {
+      "task": "bottle_q1094",
+      "object": "bottle",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "mug_q534",
+      "object": "mug",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "cracker_box_q326",
+      "object": "cracker_box",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "cracker_box_q607",
+      "object": "cracker_box",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "cracker_box_q806",
+      "object": "cracker_box",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "power_drill_q595",
+      "object": "power_drill",
+      "reason": "direct_shared"
+    },
+    {
+      "task": "pitcher_q137",
+      "object": "pitcher",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "pitcher_q826",
+      "object": "pitcher",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "chips_can_q61",
+      "object": "chips_can",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "bunny_lowpoly_q39",
+      "object": "bunny_lowpoly",
+      "reason": "fixed_endpoint_object_environment_collision"
+    },
+    {
+      "task": "bunny_lowpoly_q128",
+      "object": "bunny_lowpoly",
+      "reason": "fixed_endpoint_object_environment_collision"
+    }
+  ],
+  "pending": [],
+  "complete_cells": 188,
+  "rows": [
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.7686692960661579,
+        2.6022348418792256,
+        1.5404847986107613,
+        1.8641875863720534
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.4632899209138988,
+        1.5867607941960744,
+        1.3624986042510427,
+        1.7955729730134298
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.412224197776807,
+        1.6211564486833412,
+        1.2425690160514544,
+        1.712792804400886
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.6090843188277546,
+        2.1127592497444145,
+        1.408861857663298,
+        1.7638519336298673
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.7686692960661579,
+        2.3524712486747767,
+        1.5756427764181644,
+        1.8641875863720534
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.4632899209138988,
+        1.5867607941960744,
+        1.3624986042510427,
+        1.7955729730134298
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.412224197776807,
+        1.6211564486833412,
+        1.2425690160514544,
+        1.712792804400886
+      ]
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.6090843188277546,
+        2.1127592497444145,
+        1.408861857663298,
+        1.7638519336298673
+      ]
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 4,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 4,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 4,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 4,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 4,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 4,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 4,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 4,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.586452328553909,
+        1.427186758117398
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.6207885510223083,
+        1.8339286040412932
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.6066251808606486,
+        1.6416941741335482
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.429903365661363,
+        1.6272480805413507
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.586452328553909,
+        1.427186758117398
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.6207885510223083,
+        1.8339286040412932
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.6066251808606486,
+        1.6416941741335482
+      ]
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 2,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 2,
+      "success_lengths": [
+        1.429903365661363,
+        1.6272480805413507
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 4,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.4858474426232173,
+        1.7789978105164257,
+        1.0849835135572072
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 4,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.368793960494468,
+        1.3803734289344303,
+        1.1980278651924485
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 4,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.3622446102955654,
+        1.4161589315445007,
+        1.143871714832516
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 4,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.5623149256507105,
+        1.5435530523948864,
+        0.9201732996326795
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 3,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 3,
+      "success_lengths": [
+        1.4858474426232173,
+        1.8222888638989145,
+        1.0849835135572072
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 3,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 3,
+      "success_lengths": [
+        1.368793960494468,
+        1.3803734289344303,
+        1.1980278651924485
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 3,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 3,
+      "success_lengths": [
+        1.3622446102955654,
+        1.4161589315445007,
+        1.143871714832516
+      ]
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 3,
+      "success": 3,
+      "first_found": 3,
+      "refinement_available": 3,
+      "success_lengths": [
+        1.5623149256507105,
+        1.5435530523948864,
+        1.1319339766713248
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 3,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 3,
+      "success_lengths": [
+        5.032528677652517,
+        1.5168013912644407
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 3,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 3,
+      "success_lengths": [
+        5.772479561952998,
+        1.373389029927938
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 3,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 3,
+      "success_lengths": [
+        4.694130312334305,
+        1.3219018372168423
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 3,
+      "success": 2,
+      "first_found": 2,
+      "refinement_available": 3,
+      "success_lengths": [
+        6.007583857423576,
+        1.2301130580797877
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 1,
+      "success": 1,
+      "first_found": 1,
+      "refinement_available": 1,
+      "success_lengths": [
+        1.5090457667144819
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 1,
+      "success": 1,
+      "first_found": 1,
+      "refinement_available": 1,
+      "success_lengths": [
+        1.3810697951582034
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 1,
+      "success": 1,
+      "first_found": 1,
+      "refinement_available": 1,
+      "success_lengths": [
+        1.3219018372168423
+      ]
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 1,
+      "success": 1,
+      "first_found": 1,
+      "refinement_available": 1,
+      "success_lengths": [
+        1.2301130580797877
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.7119866392231695,
+        1.488109719658778,
+        1.7716614674083595,
+        2.3784805818744776
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.359539429791756,
+        1.857969112734773,
+        2.1215757635627757,
+        1.920836560872685
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.1685481114578176,
+        1.4211719218712617,
+        1.9739743915785497,
+        1.5433060840283175
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.327284162227653,
+        1.756455382955838,
+        2.0826591031072335,
+        1.7085155744034393
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.7119866392231695,
+        1.488109719658778,
+        1.7716614674083595,
+        2.3784805818744776
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.359539429791756,
+        1.6067559486475025,
+        2.1215757635627757,
+        1.920836560872685
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.1685481114578176,
+        1.4211719218712617,
+        1.9739743915785497,
+        1.5433060840283175
+      ]
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.327284162227653,
+        1.756455382955838,
+        2.0826591031072335,
+        1.7085155744034393
+      ]
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 3,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 3,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 3,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 3,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 3,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 3,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 3,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 3,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 0,
+      "success": 0,
+      "first_found": 0,
+      "refinement_available": 0,
+      "success_lengths": []
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 5,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 5,
+      "success_lengths": [
+        2.0403239799714425,
+        1.400271347128439,
+        1.7118121968624707,
+        2.37774992544714
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 5,
+      "success": 5,
+      "first_found": 5,
+      "refinement_available": 5,
+      "success_lengths": [
+        2.302115637141108,
+        2.140848471404285,
+        2.3010674051003615,
+        2.4421629219282717,
+        1.9460698110290935
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 5,
+      "success": 5,
+      "first_found": 5,
+      "refinement_available": 5,
+      "success_lengths": [
+        1.828901530103963,
+        1.6858657472441445,
+        1.839133630785245,
+        1.3894524319365935,
+        2.1205657561866555
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 5,
+      "success": 5,
+      "first_found": 5,
+      "refinement_available": 5,
+      "success_lengths": [
+        1.6173328676009238,
+        1.1474526064805335,
+        1.9937075505007362,
+        1.5364453726436182,
+        2.080593317083548
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.0403239799714425,
+        1.3625076632116202,
+        1.7118121968624707,
+        2.37774992544714
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        2.302115637141108,
+        1.3855075595698945,
+        2.3010674051003615,
+        1.9460698110290935
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.828901530103963,
+        1.3655226325851462,
+        1.839133630785245,
+        2.1205657561866555
+      ]
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 4,
+      "success": 4,
+      "first_found": 4,
+      "refinement_available": 4,
+      "success_lengths": [
+        1.6173328676009238,
+        1.3653749385891834,
+        1.9937075505007362,
+        2.080593317083548
+      ]
+    }
+  ],
+  "final_audit_pass": true,
+  "audited_artifact_count": 404646
+}

@@ -1,0 +1,1 @@
+[{"table":7,"object":"power_drill","metric":"ROC-AUC","accepted_display":0.99,"correct_display":1.00,"computed":0.9950274911562124},{"table":9,"object":"power_drill","m":100,"mode":"random","metric":"MAE","accepted_display":0.63,"correct_display":0.62,"computed":0.6249245042409072}]

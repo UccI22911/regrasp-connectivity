@@ -1,0 +1,44 @@
+\begin{table*}[!tbp]
+\centering
+\caption{Threshold replay on 40 pose pairs per object without direct shared grasps.}
+\label{tab_h_threshold}
+\begin{threeparttable}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}@{}l rr cc cc cc cc@{}}
+\toprule
+ & \multicolumn{2}{c}{\(h\)}
+ & \multicolumn{2}{c}{\(R_{\mathrm{ret}}\)} 
+ & \multicolumn{2}{c}{\(V_{\mathrm{sel}}\)}
+ & \multicolumn{2}{c}{\(S_{50}\)}
+ & \multicolumn{2}{c}{sel-err} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\cmidrule(lr){8-9}\cmidrule(l){10-11}
+Obj. & \(h_{F1}\) & \(h_{\mathrm{plan}}\)
+ & F1 & plan & F1 & plan & F1 & plan & F1 & plan \\
+\midrule
+Bt & $-12.76$ & $-12.59$
+ & 0.65 & 0.65 & 0.58 & 0.58 & 0.62 & 0.62 & 0.12 & 0.12 \\
+M & $-8.43$ & $-8.43$
+ & 0.12 & 0.12 & 0.12 & 0.12 & 0.12 & 0.12 & 0.00 & 0.00 \\
+Bn & $-11.52$ & $-11.32$
+ & 0.82 & 0.82 & 0.72 & 0.72 & 0.78 & 0.78 & 0.12 & 0.12 \\
+P & $-12.46$ & $-11.46$
+ & 0.62 & 0.62 & 0.60 & 0.60 & 0.60 & 0.60 & 0.04 & 0.04 \\
+Cb & $-11.70$ & $-11.70$
+ & 0.90 & 0.90 & 0.88 & 0.88 & 0.90 & 0.90 & 0.03 & 0.03 \\
+Pi & $-10.47$ & $-9.14$
+ & 0.90 & 0.90 & \textbf{0.78} & 0.75 & 0.90 & 0.90 & \textbf{0.14} & 0.17 \\
+Cc & $-10.20$ & $-10.20$
+ & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.00 & 0.00 \\
+Pd & $-13.02$ & $-13.02$
+ & 0.05 & 0.05 & 0.05 & 0.05 & 0.05 & 0.05 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular*}
+\begin{tablenotes}
+\footnotesize
+\item[Note 1] Same 40 held-out cached pose pairs per object. $h_{F1}$ is calibrated by pair-level $F_1$, $h_{\rm plan}$ maximizes analytical $S_{50}$ on 13 separate validation pose pairs. Cached horizons are $N=1,\ldots,5$. Only the return gate changes. Candidate thresholds include energy quantiles and $h_{F1}$. 
+\item[Note 2] $R_{\rm ret}$: predicted return fraction, $V_{\rm sel}$: analytical success of the selected return, $S_{50}$: any verified candidate in the returned horizon\textquotesingle s own-ranked final top 50. No return is a failure. Sel-err: invalid selected returns divided by predicted returns. Fractions use the original replay protocol. Bold marks the better value in each threshold pair.
+\end{tablenotes}
+\end{threeparttable}
+\end{table*}

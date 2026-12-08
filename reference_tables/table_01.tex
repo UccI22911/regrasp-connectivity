@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\begin{threeparttable} 
+\caption{Pair-score validity on 2000 held-out pose pairs per object. Best values in each column are bold.}
+\label{tab_qpair_corr}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{\hspace{8pt}}lrrrr@{}}
+\toprule
+Obj. & $\rho\uparrow$ & $\rho_+\uparrow$ & \shortstack{FPR$\downarrow$\\(\%)} & \shortstack{FNR$\downarrow$\\(\%)} & Obj. & $\rho\uparrow$ & $\rho_+\uparrow$ & \shortstack{FPR$\downarrow$\\(\%)} & \shortstack{FNR$\downarrow$\\(\%)}\\
+\midrule
+Bt & 0.797 & 0.961 & 1.4 & 2.8 & Cb & 0.961 & 0.970 & 9.6 & 2.6\\
+M & 0.912 & \textbf{0.974} & 0.6 & 2.6 & Pi & 0.933 & 0.924 & 3.9 & 5.7\\
+Bn & 0.947 & 0.950 & 6.6 & 1.8 & Cc & \textbf{0.977} & 0.972 & 23.1 & \textbf{0.8}\\
+P & 0.870 & 0.925 & 4.7 & 6.5 & Pd & 0.829 & 0.951 & \textbf{0.4} & 1.7\\
+\bottomrule\end{tabular*}
+\begin{tablenotes}[flushleft]\footnotesize
+\item[Note 1] $\rho$: Spearman correlation of $-Q_{\rm pair}$ with the analytical shared-grasp count over all pairs.  $\rho_{+}$: connected pairs only. 
+\item[Note 2] FPR/FNR are the false-positive/false-negative rates of the composed-energy gate, $\min_{\boldsymbol g}[E(\mathbf T_a,\boldsymbol g)+E(\mathbf T_b,\boldsymbol g)]<h$. 
+\end{tablenotes}
+\end{threeparttable}
+\end{table}

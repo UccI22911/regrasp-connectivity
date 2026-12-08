@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the paper corresponding to this code."
+title: "Differentiable Shared-Grasp Connectivity Metric for Regrasp Object Pose Planning"
+type: software
+version: 1.0.0
+date-released: 2026-12-08
+url: "https://github.com/UccI22911/regrasp-connectivity"
+authors:
+  - family-names: Qin
+    given-names: Liang
+  - family-names: Wan
+    given-names: Weiwei
+  - family-names: Harada
+    given-names: Kensuke
+license: MIT

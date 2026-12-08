@@ -1,0 +1,7 @@
+{
+  "manifest_id": "5c5077e3b0cc4443c0ea685394f6490d34fc670be71195281ca585fb02225f10",
+  "summary_sha256": "9a0b5e42e4c09ffb29a534928800d1897c0b93805234a7aff4682451eca6c4c9",
+  "analysis_sha256": "55f570b47f2cab562da83f997592b394f3a89e06fef9483d52211b2cbd30b268",
+  "state": "complete",
+  "scope": "Matched N1 controls and fixed-N saved-batch cross-ranking; no RRT or outer-horizon end-to-end claim"
+}

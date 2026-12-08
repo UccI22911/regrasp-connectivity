@@ -1,0 +1,7 @@
+{
+  "manifest_id": "ca453adaa82005f00a120a1f735f0e01a4f8c03c0136edea461a397c248f89df",
+  "summary_sha256": "ad117d2118c1bd2c2428b8411ec10cab84de6d6bae9b8462503e7cb973286d32",
+  "analysis_sha256": "5029d6fb1a88d44bcd117712a8ccdea032666d9524ed0ad3fff1723205e0104c",
+  "state": "complete",
+  "claim": "Fixed-horizon objective comparison; no gated return or full robot-motion success claim"
+}

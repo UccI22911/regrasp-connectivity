@@ -1,0 +1,13 @@
+{
+  "scope": "CPU functional smoke only, independent workspace; 2 candidates, 1 update, 1 analytical check. Not formal experiment samples.",
+  "passed": true,
+  "arms": [
+    "reg",
+    "sum",
+    "smax",
+    "jh",
+    "grad",
+    "noise",
+    "initial"
+  ]
+}

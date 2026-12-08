@@ -1,0 +1,27 @@
+\begin{table*}[!tbp]
+\centering\begin{threeparttable}
+\caption{Object-wise fixed-horizon candidate validity and verification-driven search success.}
+\label{tab_multistep_fixed}\label{tab_verified_horizon_results}
+\fontsize{7}{8.6}\selectfont\setlength{\tabcolsep}{1.7pt}\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X@{\hspace{7pt}}>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X@{}}
+\toprule
+\multirow{3}{*}{Obj.} & \multicolumn{12}{c}{(a) Fixed-horizon S.V. (\%), ranked by $J_{\rm seq}$} & \multicolumn{4}{c}{(b) Search: successful queries}\\
+\cmidrule(lr){2-13}\cmidrule(l){14-17}
+ & \multicolumn{4}{c}{$N=1$} & \multicolumn{4}{c}{$N=2$} & \multicolumn{4}{c}{$N=3$} & \multirow{2}{*}{$n$} & \multirow{2}{*}{$J_{\rm seq}$} & \multicolumn{1}{c}{\multirow{2}{*}{$J_{\rm seq}^{\lambda}\ \star$}} & \multirow{2}{*}{$\mathrm{SM}$}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+ & $n$ & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}\ \star$ & $\mathrm{SM}$ & $n$ & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}\ \star$ & $\mathrm{SM}$ & $n$ & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}\ \star$ & $\mathrm{SM}$ & & & \multicolumn{1}{c}{} &\\
+\midrule
+Bt & 311 & \textbf{98.35} & 97.70 & 97.50 & 242 & 27.53 & \textbf{41.98} & 21.19 & 44 & 2.77 & \textbf{8.36} & 1.68 & 597 & 589 & \textbf{596} & 576\\
+M & 136 & \textbf{99.66} & 98.66 & 99.53 & 0 & --- & --- & --- & 0 & --- & --- & --- & 136 & \textbf{136} & \textbf{136} & \textbf{136}\\
+Bn & 901 & 89.13 & \textbf{91.15} & 87.55 & 98 & 29.43 & \textbf{41.02} & 19.27 & 1 & 2.00 & \textbf{8.00} & 0.00 & 1000 & \textbf{1000} & \textbf{1000} & 998\\
+P & 442 & 93.95 & \textbf{95.51} & 91.44 & 209 & 26.95 & \textbf{44.32} & 17.89 & 13 & 3.23 & \textbf{5.38} & 2.31 & 664 & \textbf{664} & \textbf{664} & 662\\
+Cb & 984 & 90.59 & \textbf{93.84} & 89.22 & 16 & 45.88 & \textbf{60.50} & 38.12 & 0 & --- & --- & --- & 1000 & \textbf{1000} & \textbf{1000} & \textbf{1000}\\
+Pi & 942 & 94.75 & \textbf{94.77} & 91.88 & 58 & 55.66 & \textbf{64.72} & 39.97 & 0 & --- & --- & --- & 1000 & \textbf{1000} & \textbf{1000} & \textbf{1000}\\
+Cc & 996 & 97.20 & \textbf{97.28} & 97.04 & 4 & 90.00 & \textbf{92.00} & 86.50 & 0 & --- & --- & --- & 1000 & \textbf{1000} & \textbf{1000} & \textbf{1000}\\
+Pd & 46 & 95.52 & \textbf{96.26} & 95.13 & 0 & --- & --- & --- & 0 & --- & --- & --- & 46 & \textbf{46} & \textbf{46} & \textbf{46}\\
+\bottomrule\end{tabularx}
+\begin{tablenotes}[flushleft]\fontsize{6.6}{7.8}\selectfont
+\item Each objective uses ordinary $J_{\rm seq}$ ranking. SM: smooth maximum. $\star$ identifies balanced generation with ordinary ranking. Bold marks the highest observed value within each comparison, including ties. Dashes denote empty horizon groups.
+\item In (a), $n$ is the query count at each prescribed graph horizon. In (b), $n$ is the full registered object cohort and each search starts at $N=1$, advancing after all 50 candidates fail, up to $N=3$. Success denotes analytical shared-grasp/IK/collision acceptance. Pooled ranking and search summaries appear in Table~\ref{tab_generation_search_summary}.
+\end{tablenotes}\end{threeparttable}
+\end{table*}

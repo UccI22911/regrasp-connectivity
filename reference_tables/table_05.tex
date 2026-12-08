@@ -1,0 +1,49 @@
+\begin{table}[!htbp]  
+    \centering
+    \begin{threeparttable}
+    \caption{Graph-candidate prioritization: first-call motion success and mean planning calls.}
+    \label{tab_ordering}
+    \scriptsize
+    \setlength{\tabcolsep}{1.5pt}
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{4}{r@{\extracolsep{0pt}\kern.2em/\kern.2em}l@{\extracolsep{\fill}}}rrrr@{}}
+    \toprule
+    & \multicolumn{8}{c}{First-call success $\uparrow$} & \multicolumn{4}{c}{Mean calls $\downarrow$}\\
+    \cmidrule(lr){2-9}\cmidrule(lr){10-13}
+Obj. & \multicolumn{2}{c}{$J_{\mathrm{seq}}$} & \multicolumn{2}{c}{$J_{\mathrm{seq}}^{\lambda}$} & \multicolumn{2}{c}{Share} & \multicolumn{2}{c}{Rand} & $J_{\mathrm{seq}}$ & $J_{\mathrm{seq}}^{\lambda}$ & Share & Rand\\
+    \midrule
+    \multicolumn{13}{c}{$N{=}1$}\\
+Bt & \textbf{76} & \textbf{100} & 68 & 100 & 58 & 100 & 52 & 100 & \textbf{5.6} & 6.0 & 5.7 & 6.0\\
+M & 15 & 100 & \textbf{19} & \textbf{100} & 5 & 100 & 10 & 100 & 14.9 & \textbf{14.5} & \textbf{14.5} & 14.8\\
+Bn & \textbf{35} & \textbf{100} & 26 & 100 & 28 & 100 & 11 & 100 & \textbf{12.1} & 13.1 & 12.3 & 13.2\\
+P & \textbf{88} & \textbf{100} & 87 & 100 & 71 & 100 & 63 & 100 & \textbf{3.3} & \textbf{3.3} & 3.6 & 3.8\\
+Cb & \textbf{67} & \textbf{100} & 65 & 100 & 60 & 100 & 38 & 100 & \textbf{7.3} & 7.5 & 7.7 & 7.8\\
+Pi & \textbf{31} & \textbf{100} & 22 & 100 & 22 & 100 & 13 & 100 & \textbf{12.9} & 13.8 & 13.2 & 13.9\\
+Cc & 79 & 100 & \textbf{80} & \textbf{100} & 64 & 100 & 50 & 100 & \textbf{4.2} & \textbf{4.2} & 4.9 & 4.3\\
+Pd & 14 & 46 & \textbf{17} & \textbf{46} & 11 & 46 & 7 & 46 & 11.3 & \textbf{11.2} & 11.4 & 11.9\\
+    \midrule
+    \multicolumn{13}{c}{$N{=}2$}\\
+Bt & \textbf{82} & \textbf{100} & 81 & 100 & 16 & 100 & 43 & 100 & \textbf{4.4} & \textbf{4.4} & 12.2 & 5.1\\
+M & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+Bn & \textbf{13} & \textbf{98} & 9 & 98 & 6 & 98 & 3 & 98 & \textbf{17.2} & 17.5 & 18.2 & 18.2\\
+P & \textbf{86} & \textbf{100} & 81 & 100 & 68 & 100 & 59 & 100 & \textbf{3.7} & 4.1 & 4.0 & 4.0\\
+Cb & \textbf{6} & \textbf{16} & 4 & 16 & 5 & 16 & 2 & 16 & \textbf{12.9} & 14.6 & \textbf{12.9} & 13.4\\
+Pi & \textbf{9} & \textbf{58} & 8 & 58 & 7 & 58 & 3 & 58 & 16.2 & 17.3 & \textbf{15.9} & 17.1\\
+Cc & \textbf{3} & \textbf{4} & \textbf{3} & \textbf{4} & \textbf{3} & \textbf{4} & 1 & 4 & \textbf{5.8} & \textbf{5.8} & \textbf{5.8} & 7.5\\
+Pd & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+    \midrule
+    \multicolumn{13}{c}{$N{=}3$}\\
+Bt & \textbf{83} & \textbf{100} & \textbf{83} & \textbf{100} & 18 & 100 & 32 & 100 & \textbf{4.2} & \textbf{4.2} & 12.9 & 5.6\\
+M & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+Bn & 0 & 1 & 0 & 1 & 0 & 1 & 0 & 1 & 20.0 & 20.0 & 20.0 & 20.0\\
+P & \textbf{13} & \textbf{13} & \textbf{13} & \textbf{13} & 7 & 13 & 4 & 13 & \textbf{1.0} & \textbf{1.0} & 9.8 & 3.0\\
+Cb & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+Pi & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+Cc & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+Pd & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & \multicolumn{2}{c}{--} & -- & -- & -- & --\\
+    \bottomrule
+    \end{tabular*}
+\begin{tablenotes}[flushleft]\footnotesize
+\item[Note 1] First-call cells: successes/evaluated pose pairs. Mean calls: complete-path attempts, including failures. Dash: no result. Bold: row best, including ties.
+\item[Note 2] Graph and EBM share the labelled pose source. At $N=3$, beam pruning keeps up to 20 partial paths per second-layer node, retained paths can differ across procedures.
+\end{tablenotes}\end{threeparttable}
+\end{table}

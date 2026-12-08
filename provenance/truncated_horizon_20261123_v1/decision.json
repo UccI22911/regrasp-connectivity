@@ -1,0 +1,7 @@
+{
+  "manifest_id": "37aef02127e440956e9be4988861f8f7eac5ef633d3a89861f627ddd5bea7026",
+  "summary_sha256": "110df701886b0f6d1af3fb6460cab830adb6d25246722761dc9cf11f65a01b27",
+  "analysis_sha256": "060a42d20c8f5a6f4ba24451bbbf41e288ff0e19085e9c11f1c7f50be69438cf",
+  "state": "complete",
+  "scope": "N2/N3 matched truncated generator; ordinary ranking; analytical verification only"
+}

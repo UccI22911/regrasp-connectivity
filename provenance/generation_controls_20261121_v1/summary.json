@@ -1,0 +1,1387 @@
+{
+  "manifest_id": "5c5077e3b0cc4443c0ea685394f6490d34fc670be71195281ca585fb02225f10",
+  "utc": "2026-11-21T16:53:48.216150+00:00",
+  "complete_queries": 5443,
+  "expected_queries": 5443,
+  "control_queries": 4758,
+  "expected_control_queries": 4758,
+  "cross_groups": 21772,
+  "new_control_groups": 14274,
+  "rows": [
+    {
+      "family": "controls",
+      "object": "bottle",
+      "N": 1,
+      "arm": "sum",
+      "n": 311,
+      "SV50": 98.34726688102894,
+      "Cmin50": 1.0761414790996784,
+      "S50": 99.35691318327974
+    },
+    {
+      "family": "controls",
+      "object": "bottle",
+      "N": 1,
+      "arm": "reg",
+      "n": 311,
+      "SV50": 97.69774919614147,
+      "Cmin50": 1.0747266881028936,
+      "S50": 99.35691318327974
+    },
+    {
+      "family": "controls",
+      "object": "bottle",
+      "N": 1,
+      "arm": "grad",
+      "n": 311,
+      "SV50": 98.85530546623794,
+      "Cmin50": 1.084372990353698,
+      "S50": 99.35691318327974
+    },
+    {
+      "family": "controls",
+      "object": "bottle",
+      "N": 1,
+      "arm": "noise",
+      "n": 311,
+      "SV50": 86.54662379421222,
+      "Cmin50": 0.9412861736334398,
+      "S50": 99.67845659163987
+    },
+    {
+      "family": "controls",
+      "object": "bottle",
+      "N": 1,
+      "arm": "initial",
+      "n": 311,
+      "SV50": 86.05144694533762,
+      "Cmin50": 0.9408360128617351,
+      "S50": 99.67845659163987
+    },
+    {
+      "family": "controls",
+      "object": "mug",
+      "N": 1,
+      "arm": "sum",
+      "n": 136,
+      "SV50": 99.66176470588235,
+      "Cmin50": 2.0270588235294116,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "mug",
+      "N": 1,
+      "arm": "reg",
+      "n": 136,
+      "SV50": 98.66176470588235,
+      "Cmin50": 2.0344117647058813,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "mug",
+      "N": 1,
+      "arm": "grad",
+      "n": 136,
+      "SV50": 99.75,
+      "Cmin50": 2.0200000000000005,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "mug",
+      "N": 1,
+      "arm": "noise",
+      "n": 136,
+      "SV50": 98.73529411764706,
+      "Cmin50": 1.9879411764705883,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "mug",
+      "N": 1,
+      "arm": "initial",
+      "n": 136,
+      "SV50": 98.32352941176471,
+      "Cmin50": 2.007205882352941,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "sum",
+      "n": 901,
+      "SV50": 89.1276359600444,
+      "Cmin50": 1.1118978912319648,
+      "S50": 99.55604883462819
+    },
+    {
+      "family": "controls",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "reg",
+      "n": 901,
+      "SV50": 91.15205327413985,
+      "Cmin50": 1.1638179800221977,
+      "S50": 99.44506104328525
+    },
+    {
+      "family": "controls",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "grad",
+      "n": 901,
+      "SV50": 90.6015538290788,
+      "Cmin50": 1.1311209766925632,
+      "S50": 99.33407325194229
+    },
+    {
+      "family": "controls",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "noise",
+      "n": 901,
+      "SV50": 79.56270810210877,
+      "Cmin50": 0.970366259711432,
+      "S50": 99.55604883462819
+    },
+    {
+      "family": "controls",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "initial",
+      "n": 901,
+      "SV50": 81.76026637069923,
+      "Cmin50": 0.9970477247502779,
+      "S50": 99.55604883462819
+    },
+    {
+      "family": "controls",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "sum",
+      "n": 442,
+      "SV50": 93.94570135746606,
+      "Cmin50": 0.9432579185520363,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "reg",
+      "n": 442,
+      "SV50": 95.51131221719457,
+      "Cmin50": 0.9595927601809952,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "grad",
+      "n": 442,
+      "SV50": 93.97285067873302,
+      "Cmin50": 0.9437556561085965,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "noise",
+      "n": 442,
+      "SV50": 73.76923076923077,
+      "Cmin50": 0.7407692307692305,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "initial",
+      "n": 442,
+      "SV50": 76.81900452488688,
+      "Cmin50": 0.7717194570135744,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "sum",
+      "n": 984,
+      "SV50": 90.58943089430895,
+      "Cmin50": 1.78924796747968,
+      "S50": 99.79674796747967
+    },
+    {
+      "family": "controls",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "reg",
+      "n": 984,
+      "SV50": 93.84349593495935,
+      "Cmin50": 1.9963211382113837,
+      "S50": 99.89837398373984
+    },
+    {
+      "family": "controls",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "grad",
+      "n": 984,
+      "SV50": 93.20325203252033,
+      "Cmin50": 1.8725609756097583,
+      "S50": 99.79674796747967
+    },
+    {
+      "family": "controls",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "noise",
+      "n": 984,
+      "SV50": 83.79471544715447,
+      "Cmin50": 1.4851016260162606,
+      "S50": 99.89837398373984
+    },
+    {
+      "family": "controls",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "initial",
+      "n": 984,
+      "SV50": 86.21951219512195,
+      "Cmin50": 1.573170731707317,
+      "S50": 99.89837398373984
+    },
+    {
+      "family": "controls",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "sum",
+      "n": 942,
+      "SV50": 94.7515923566879,
+      "Cmin50": 1.4581740976645479,
+      "S50": 99.78768577494692
+    },
+    {
+      "family": "controls",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "reg",
+      "n": 942,
+      "SV50": 94.77070063694268,
+      "Cmin50": 1.479256900212318,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "grad",
+      "n": 942,
+      "SV50": 96.66029723991507,
+      "Cmin50": 1.4733757961783474,
+      "S50": 99.78768577494692
+    },
+    {
+      "family": "controls",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "noise",
+      "n": 942,
+      "SV50": 83.39490445859873,
+      "Cmin50": 1.2884501061571139,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "initial",
+      "n": 942,
+      "SV50": 82.1316348195329,
+      "Cmin50": 1.262484076433124,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "sum",
+      "n": 996,
+      "SV50": 97.20281124497993,
+      "Cmin50": 1.8159839357429728,
+      "S50": 99.49799196787149
+    },
+    {
+      "family": "controls",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "reg",
+      "n": 996,
+      "SV50": 97.27710843373494,
+      "Cmin50": 1.8201204819277113,
+      "S50": 99.29718875502009
+    },
+    {
+      "family": "controls",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "grad",
+      "n": 996,
+      "SV50": 97.07429718875503,
+      "Cmin50": 1.8041767068273085,
+      "S50": 99.19678714859438
+    },
+    {
+      "family": "controls",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "noise",
+      "n": 996,
+      "SV50": 96.74899598393574,
+      "Cmin50": 1.7835341365461872,
+      "S50": 99.59839357429718
+    },
+    {
+      "family": "controls",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "initial",
+      "n": 996,
+      "SV50": 96.53413654618474,
+      "Cmin50": 1.7936144578313247,
+      "S50": 99.59839357429718
+    },
+    {
+      "family": "controls",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "sum",
+      "n": 46,
+      "SV50": 95.52173913043478,
+      "Cmin50": 2.1930434782608694,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "reg",
+      "n": 46,
+      "SV50": 96.26086956521739,
+      "Cmin50": 2.3086956521739133,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "grad",
+      "n": 46,
+      "SV50": 95.17391304347827,
+      "Cmin50": 2.172173913043479,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "noise",
+      "n": 46,
+      "SV50": 92.56521739130434,
+      "Cmin50": 2.0443478260869568,
+      "S50": 100.0
+    },
+    {
+      "family": "controls",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "initial",
+      "n": 46,
+      "SV50": 93.08695652173913,
+      "Cmin50": 2.0652173913043477,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 311,
+      "SV50": 98.34726688102894,
+      "Cmin50": 1.0761414790996784,
+      "S50": 99.35691318327974
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 311,
+      "SV50": 91.26688102893891,
+      "Cmin50": 1.003472668810289,
+      "S50": 98.39228295819936
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 311,
+      "SV50": 97.69774919614147,
+      "Cmin50": 1.0747266881028936,
+      "S50": 99.35691318327974
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 311,
+      "SV50": 88.30868167202573,
+      "Cmin50": 0.9781993569131832,
+      "S50": 98.07073954983923
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 242,
+      "SV50": 27.52892561983471,
+      "Cmin50": 0.27528925619834704,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 242,
+      "SV50": 27.33884297520661,
+      "Cmin50": 0.2733884297520661,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 242,
+      "SV50": 41.98347107438016,
+      "Cmin50": 0.41983471074380174,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 242,
+      "SV50": 41.95867768595041,
+      "Cmin50": 0.4195867768595041,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 44,
+      "SV50": 2.772727272727273,
+      "Cmin50": 0.027727272727272736,
+      "S50": 81.81818181818183
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 44,
+      "SV50": 2.772727272727273,
+      "Cmin50": 0.027727272727272736,
+      "S50": 81.81818181818183
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 44,
+      "SV50": 8.363636363636363,
+      "Cmin50": 0.08363636363636368,
+      "S50": 97.72727272727273
+    },
+    {
+      "family": "cross",
+      "object": "bottle",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 44,
+      "SV50": 8.363636363636363,
+      "Cmin50": 0.08363636363636368,
+      "S50": 97.72727272727273
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 136,
+      "SV50": 99.66176470588235,
+      "Cmin50": 2.0270588235294116,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 136,
+      "SV50": 94.52941176470588,
+      "Cmin50": 1.915,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 136,
+      "SV50": 98.66176470588235,
+      "Cmin50": 2.0344117647058813,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 136,
+      "SV50": 97.29411764705883,
+      "Cmin50": 1.9380882352941167,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "mug",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 901,
+      "SV50": 89.1276359600444,
+      "Cmin50": 1.1118978912319648,
+      "S50": 99.55604883462819
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 901,
+      "SV50": 82.85904550499446,
+      "Cmin50": 1.044905660377359,
+      "S50": 97.89123196448391
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 901,
+      "SV50": 91.15205327413985,
+      "Cmin50": 1.1638179800221977,
+      "S50": 99.44506104328525
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 901,
+      "SV50": 84.55493895671476,
+      "Cmin50": 1.0964705882352948,
+      "S50": 97.89123196448391
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 98,
+      "SV50": 29.428571428571427,
+      "Cmin50": 0.2979591836734692,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 98,
+      "SV50": 30.20408163265306,
+      "Cmin50": 0.30571428571428566,
+      "S50": 97.95918367346938
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 98,
+      "SV50": 41.02040816326531,
+      "Cmin50": 0.420408163265306,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 98,
+      "SV50": 42.59183673469388,
+      "Cmin50": 0.436122448979592,
+      "S50": 98.9795918367347
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 1,
+      "SV50": 2.0,
+      "Cmin50": 0.02,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 1,
+      "SV50": 2.0,
+      "Cmin50": 0.02,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 1,
+      "SV50": 8.0,
+      "Cmin50": 0.08,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "bunny_lowpoly",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 1,
+      "SV50": 8.0,
+      "Cmin50": 0.08,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 442,
+      "SV50": 93.94570135746606,
+      "Cmin50": 0.9432579185520363,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 442,
+      "SV50": 90.19004524886878,
+      "Cmin50": 0.9052941176470576,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 442,
+      "SV50": 95.51131221719457,
+      "Cmin50": 0.9595927601809952,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 442,
+      "SV50": 91.31221719457014,
+      "Cmin50": 0.9167420814479634,
+      "S50": 99.77375565610859
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 209,
+      "SV50": 26.94736842105263,
+      "Cmin50": 0.26947368421052625,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 209,
+      "SV50": 26.91866028708134,
+      "Cmin50": 0.26918660287081325,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 209,
+      "SV50": 44.31578947368421,
+      "Cmin50": 0.4431578947368421,
+      "S50": 99.52153110047847
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 209,
+      "SV50": 44.708133971291865,
+      "Cmin50": 0.4470813397129186,
+      "S50": 99.52153110047847
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 13,
+      "SV50": 3.230769230769231,
+      "Cmin50": 0.03230769230769231,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 13,
+      "SV50": 3.230769230769231,
+      "Cmin50": 0.03230769230769231,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 13,
+      "SV50": 5.384615384615385,
+      "Cmin50": 0.05384615384615385,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "big_screwer",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 13,
+      "SV50": 5.384615384615385,
+      "Cmin50": 0.05384615384615385,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 984,
+      "SV50": 90.58943089430895,
+      "Cmin50": 1.78924796747968,
+      "S50": 99.79674796747967
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 984,
+      "SV50": 89.09146341463415,
+      "Cmin50": 1.7185772357723579,
+      "S50": 99.1869918699187
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 984,
+      "SV50": 93.84349593495935,
+      "Cmin50": 1.9963211382113837,
+      "S50": 99.89837398373984
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 984,
+      "SV50": 92.15040650406505,
+      "Cmin50": 1.9463617886178908,
+      "S50": 98.98373983739837
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 16,
+      "SV50": 45.875,
+      "Cmin50": 0.5837500000000001,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 16,
+      "SV50": 50.875,
+      "Cmin50": 0.6337500000000001,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 16,
+      "SV50": 60.5,
+      "Cmin50": 0.7662500000000002,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 16,
+      "SV50": 66.25,
+      "Cmin50": 0.8250000000000001,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "cracker_box",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 942,
+      "SV50": 94.7515923566879,
+      "Cmin50": 1.4581740976645479,
+      "S50": 99.78768577494692
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 942,
+      "SV50": 85.33545647558387,
+      "Cmin50": 1.3139278131634842,
+      "S50": 98.61995753715499
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 942,
+      "SV50": 94.77070063694268,
+      "Cmin50": 1.479256900212318,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 942,
+      "SV50": 86.34819532908705,
+      "Cmin50": 1.346518046709131,
+      "S50": 98.08917197452229
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 58,
+      "SV50": 55.6551724137931,
+      "Cmin50": 0.5810344827586206,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 58,
+      "SV50": 53.55172413793103,
+      "Cmin50": 0.5596551724137931,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 58,
+      "SV50": 64.72413793103448,
+      "Cmin50": 0.6837931034482759,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 58,
+      "SV50": 59.55172413793103,
+      "Cmin50": 0.6300000000000001,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "pitcher",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 996,
+      "SV50": 97.20281124497993,
+      "Cmin50": 1.8159839357429728,
+      "S50": 99.49799196787149
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 996,
+      "SV50": 96.84136546184739,
+      "Cmin50": 1.8226907630522098,
+      "S50": 99.69879518072288
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 996,
+      "SV50": 97.27710843373494,
+      "Cmin50": 1.8201204819277113,
+      "S50": 99.29718875502009
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 996,
+      "SV50": 96.87751004016064,
+      "Cmin50": 1.8348795180722894,
+      "S50": 99.69879518072288
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 4,
+      "SV50": 90.0,
+      "Cmin50": 1.3800000000000001,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 4,
+      "SV50": 98.5,
+      "Cmin50": 1.55,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 4,
+      "SV50": 92.0,
+      "Cmin50": 1.4250000000000003,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 4,
+      "SV50": 98.5,
+      "Cmin50": 1.5350000000000001,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "chips_can",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "sum/sum",
+      "n": 46,
+      "SV50": 95.52173913043478,
+      "Cmin50": 2.1930434782608694,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "sum/reg",
+      "n": 46,
+      "SV50": 95.8695652173913,
+      "Cmin50": 2.1695652173913045,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "reg/sum",
+      "n": 46,
+      "SV50": 96.26086956521739,
+      "Cmin50": 2.3086956521739133,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 1,
+      "arm": "reg/reg",
+      "n": 46,
+      "SV50": 93.91304347826087,
+      "Cmin50": 2.2730434782608695,
+      "S50": 100.0
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 2,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 2,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 2,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 2,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 3,
+      "arm": "sum/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 3,
+      "arm": "sum/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 3,
+      "arm": "reg/sum",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    },
+    {
+      "family": "cross",
+      "object": "power_drill",
+      "N": 3,
+      "arm": "reg/reg",
+      "n": 0,
+      "SV50": null,
+      "Cmin50": null,
+      "S50": null
+    }
+  ],
+  "host_work": {
+    "WRS-A6000": {
+      "new_candidate_checks": 460444,
+      "analytical_seconds": 7403.3156319758855,
+      "gpu_generation_seconds": 5228.102904287633,
+      "gpu_scoring_seconds": 298.4350038971752
+    },
+    "lqin-i301": {
+      "new_candidate_checks": 463161,
+      "analytical_seconds": 10920.707297973102,
+      "gpu_generation_seconds": 0.0,
+      "gpu_scoring_seconds": 0.0
+    }
+  },
+  "final_audit_pass": true
+}

@@ -1,0 +1,13 @@
+{
+  "manifest_id": "61dc3a3c46ad86198f9a66e20775c4620f3049beb543537bed1252c4bea54802",
+  "queries": 4758,
+  "final_audit_pass": true,
+  "summary_sha256": "69f1775decea0cbac67b9bf6993435962ab0fa12c7cc444585899287333c8c10",
+  "analysis_sha256": "3d36b3778dc0428d536a579dc63910c64b5363c64057653ba0fb9ca57313e9bc",
+  "decision_sha256": "2d192a0a5338a90c629aec8a4333300d0573371bd92e67b84a7a32a590fa140d",
+  "host_audits": {
+    "local": "76a9019ec409a617e97a0318dc50ed261cc03b2a1ad9a95b5702d17f07b7a614",
+    "remote": "5246a4f7a3c406feb1cc3dac0a22eb05973da538c615d506f20edbd152a907bf"
+  },
+  "utc": "2026-11-22T11:36:56.571438+00:00"
+}

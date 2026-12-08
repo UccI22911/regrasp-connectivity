@@ -1,0 +1,744 @@
+{
+  "manifest_id": "17f8b9eb1a639b4ea8b3957dc80d941f609963642e08a66fb09cd373d3c12750",
+  "utc": "2026-11-21T03:10:37.480887+00:00",
+  "registered_queries": 104,
+  "complete_queries": 104,
+  "eligible_complete_queries": 80,
+  "eligible_per_object": {
+    "bottle": 10,
+    "mug": 10,
+    "cracker_box": 10,
+    "power_drill": 10,
+    "pitcher": 10,
+    "chips_can": 10,
+    "bunny_lowpoly": 10,
+    "big_screwer": 10
+  },
+  "excluded": [
+    {
+      "object": "bottle",
+      "pair_id": 1094,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "mug",
+      "pair_id": 534,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 326,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 607,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 806,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "power_drill",
+      "pair_id": 595,
+      "reason": "direct_shared",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "pitcher",
+      "pair_id": 137,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "pitcher",
+      "pair_id": 826,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "chips_can",
+      "pair_id": 61,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "bunny_lowpoly",
+      "pair_id": 39,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "bunny_lowpoly",
+      "pair_id": 128,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_20261119_v1"
+    },
+    {
+      "object": "bottle",
+      "pair_id": 1556,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "bottle",
+      "pair_id": 3730,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "mug",
+      "pair_id": 5,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 150,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 958,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 449,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "cracker_box",
+      "pair_id": 610,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "power_drill",
+      "pair_id": 224,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "power_drill",
+      "pair_id": 556,
+      "reason": "direct_shared",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "power_drill",
+      "pair_id": 337,
+      "reason": "direct_shared",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "pitcher",
+      "pair_id": 105,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "chips_can",
+      "pair_id": 934,
+      "reason": "direct_shared",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    },
+    {
+      "object": "bunny_lowpoly",
+      "pair_id": 278,
+      "reason": "fixed_endpoint_object_environment_collision",
+      "cohort": "r21_trajectory_g20_n10_extension_20261119_v1"
+    }
+  ],
+  "complete_cells": 532,
+  "rows": [
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 2.297136499681361
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.6906769023292894
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.9168417958416242
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 2.1486391553272357
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.8285246204078278
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.7005537001845576
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.5546276257830778
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.702064597836028
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.4452503795633298
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.377843819035212
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.2216241856155512
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.339107208620916
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 1,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.4452503795633298
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 1,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.377843819035212
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 1,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.2216241856155512
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 1,
+      "first_found": 1,
+      "success": 1,
+      "mean_success_length": 1.339107208620916
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.665087385319607
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.753695634265503
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.5126513396418626
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.5255682086558344
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 8,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.6627015931658855
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 8,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.7343087628614071
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 8,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.5126513396418626
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 8,
+      "first_found": 8,
+      "success": 8,
+      "mean_success_length": 1.5290481921547112
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.5124955025693425
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.3988295700039721
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.3559431766704075
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.4163733186009817
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.5112308202138272
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.3988295700039721
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.3559431766704075
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.442754222841922
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.3834447960147065
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.6064722666002673
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.3252866451429712
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.7126398429666096
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 3,
+      "first_found": 3,
+      "success": 3,
+      "mean_success_length": 1.4978316272854497
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 3,
+      "first_found": 3,
+      "success": 3,
+      "mean_success_length": 1.491907047172661
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 3,
+      "first_found": 3,
+      "success": 3,
+      "mean_success_length": 1.5291724899386316
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 3,
+      "first_found": 3,
+      "success": 3,
+      "mean_success_length": 1.4770194679326736
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 2.065203720745591
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.8985386956702581
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.736281491069537
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.9009080650070243
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 2.065203720745591
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.8767226396899233
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.736281491069537
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.9009080650070243
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.7226074237515467
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.428455987461907
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 1.8653488137536716
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.1121460687765485
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 4,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.5570772253961906
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 4,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.782007553685771
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 4,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 1.8653488137536716
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 4,
+      "first_found": 4,
+      "success": 4,
+      "mean_success_length": 2.1121460687765485
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "C",
+      "n": 10,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.8342892595024591
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "R",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.9522397484712528
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "J0",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.7516305385590374
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "arm": "J",
+      "n": 10,
+      "first_found": 10,
+      "success": 10,
+      "mean_success_length": 1.760558306609473
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "C",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.7570528921223691
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "R",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.7867650992369783
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "J0",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.7491779267160676
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "arm": "J",
+      "n": 9,
+      "first_found": 9,
+      "success": 9,
+      "mean_success_length": 1.7808695400652463
+    }
+  ],
+  "final_audit_pass": true,
+  "audited_artifact_count": 1205833
+}

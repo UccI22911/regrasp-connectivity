@@ -1,0 +1,131 @@
+{
+  "utc": "2026-11-18T01:33:20.354571+00:00",
+  "reason": "Rebalance affinity when completed workers free cores, avoiding crowded adopted cores while others idle; no new compute or scientific changes.",
+  "files": {
+    "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": {
+      "previous_sha256": "b88051ccec15656976c3e384c044ce10a82650798def6e74c3caf5c3025791aa",
+      "sha256": "0479864ae9fa0a87d2c312cef368d1f02a060c9eddacb93f68fcde6a87c43d11"
+    },
+    "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": {
+      "previous_sha256": "8e22e11e6ba380a9c40305fc9c50204d606593549cee19a5e8c5773ec104a706",
+      "sha256": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701"
+    },
+    "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": {
+      "previous_sha256": "c49922f52b8c4aef6911ec5d0b6ade2e1fd771f55f292e97852b3c8d459a00b0",
+      "sha256": "a8d19e7db24a141404dba45d5868aa5e13709f04f7dc14405f23ec0b9cfa0dd9"
+    },
+    "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_exact_count_cache.py": {
+      "sha256": "196abf70926fda7522fb4e5cc358f157fed1fdf1cf63887519661284449ca8ea"
+    },
+    "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_portable_generation.py": {
+      "sha256": "74614eb6d7efe4c99451abce5b0f2343b898e05d2ce3062babe1a90ac3a01320"
+    },
+    "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_dispatch_v2.py": {
+      "previous_sha256": "515bd3c97f6492357a17c84b099466b800bd7afb8531c97f769cb2cfd2fe81c3",
+      "sha256": "7979a647b23122581270aea094d99e0793fce4dc4136f9d860d38ac00c7b87ea"
+    }
+  },
+  "previous_patch": {
+    "utc": "2026-11-18T01:25:28.252534+00:00",
+    "reason": "Operational CPU reserve 2 local/1 remote; dispatcher adopts existing workers without restart and fills released CPU slots with verification tasks. Routes only 16 untouched complete-cache One-step tasks (32 queries) to remote, preserving original arrays, seeds, budgets and generator source. Portable cache loader verifies origin, identity, file SHA and shapes; results retain optimization source host/device. RAM/VRAM/GPU leases unchanged.",
+    "files": {
+      "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": {
+        "previous_sha256": "b88051ccec15656976c3e384c044ce10a82650798def6e74c3caf5c3025791aa",
+        "sha256": "0479864ae9fa0a87d2c312cef368d1f02a060c9eddacb93f68fcde6a87c43d11"
+      },
+      "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": {
+        "previous_sha256": "8e22e11e6ba380a9c40305fc9c50204d606593549cee19a5e8c5773ec104a706",
+        "sha256": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701"
+      },
+      "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": {
+        "previous_sha256": "c49922f52b8c4aef6911ec5d0b6ade2e1fd771f55f292e97852b3c8d459a00b0",
+        "sha256": "a8d19e7db24a141404dba45d5868aa5e13709f04f7dc14405f23ec0b9cfa0dd9"
+      },
+      "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_exact_count_cache.py": {
+        "sha256": "196abf70926fda7522fb4e5cc358f157fed1fdf1cf63887519661284449ca8ea"
+      },
+      "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_portable_generation.py": {
+        "sha256": "74614eb6d7efe4c99451abce5b0f2343b898e05d2ce3062babe1a90ac3a01320"
+      },
+      "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_dispatch_v2.py": {
+        "sha256": "515bd3c97f6492357a17c84b099466b800bd7afb8531c97f769cb2cfd2fe81c3"
+      }
+    },
+    "previous_patch": {
+      "utc": "2026-11-18T01:05:24.061219+00:00",
+      "reason": "Exact one-step full-count reuse: fixed endpoint feasibility cached per query/pool/robot/object; mid feasibility evaluated once for both edges. All grasp IDs and original multi-IK/collision predicates retained. Generation module and frozen caches unchanged. Existing running workers finish unchanged; subsequent workers opt in. No scheduling/scientific budget change.",
+      "validation_file": "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/reports/exact_count_cache_validation_20261118.json",
+      "files": {
+        "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": {
+          "previous_sha256": "b0b978f977250a0f48359057ec09d124f22cb2859d2fd632fcb721abf0a37fa9",
+          "sha256": "b88051ccec15656976c3e384c044ce10a82650798def6e74c3caf5c3025791aa"
+        },
+        "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": {
+          "previous_sha256": "8e22e11e6ba380a9c40305fc9c50204d606593549cee19a5e8c5773ec104a706",
+          "sha256": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701"
+        },
+        "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": {
+          "previous_sha256": "c49922f52b8c4aef6911ec5d0b6ade2e1fd771f55f292e97852b3c8d459a00b0",
+          "sha256": "a8d19e7db24a141404dba45d5868aa5e13709f04f7dc14405f23ec0b9cfa0dd9"
+        },
+        "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_exact_count_cache.py": {
+          "sha256": "196abf70926fda7522fb4e5cc358f157fed1fdf1cf63887519661284449ca8ea"
+        }
+      },
+      "previous_patch": {
+        "utc": "2026-11-17T11:04:32.108734+00:00",
+        "reason": "Same deterministic GPU generation can be precomputed during CPU IK checks; identity, source, manifest and array hash verified; no hard-check outcome is cached. Retains prior serialization and paired-pose routing fixes.",
+        "files": {
+          "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": {
+            "previous_sha256": "9818862e25ed76c7817c48e2b354b132d538e7a9f1e10391797db0388987621c",
+            "sha256": "b0b978f977250a0f48359057ec09d124f22cb2859d2fd632fcb721abf0a37fa9"
+          },
+          "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": {
+            "previous_sha256": "8e22e11e6ba380a9c40305fc9c50204d606593549cee19a5e8c5773ec104a706",
+            "sha256": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701"
+          },
+          "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": {
+            "previous_sha256": "c49922f52b8c4aef6911ec5d0b6ade2e1fd771f55f292e97852b3c8d459a00b0",
+            "sha256": "a8d19e7db24a141404dba45d5868aa5e13709f04f7dc14405f23ec0b9cfa0dd9"
+          }
+        },
+        "previous_patch": {
+          "utc": "2026-11-17T10:54:25.634588+00:00",
+          "reason": "Retain JSON-matrix fix; route pose_budget explicitly to paired J0/Jseq implementation instead of inherited old J0-only method. Pre-paired wrapper observations preserved separately, not counted as registered method cells.",
+          "files": {
+            "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": {
+              "previous_sha256": "9818862e25ed76c7817c48e2b354b132d538e7a9f1e10391797db0388987621c",
+              "sha256": "b0b978f977250a0f48359057ec09d124f22cb2859d2fd632fcb721abf0a37fa9"
+            },
+            "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": {
+              "previous_sha256": "8e22e11e6ba380a9c40305fc9c50204d606593549cee19a5e8c5773ec104a706",
+              "sha256": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701"
+            },
+            "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": {
+              "previous_sha256": "c49922f52b8c4aef6911ec5d0b6ade2e1fd771f55f292e97852b3c8d459a00b0",
+              "sha256": "709ee6332258e1adcc8c732976094e35135b979781b9a54f32c43b64aaa16889"
+            }
+          },
+          "previous_patch": {
+            "utc": "2026-11-17T10:47:39.899551+00:00",
+            "reason": "Operational JSON endpoint lists restored to numpy matrices before target collision check; no numerical/scientific parameter change. Hash-verifier supports audited overlay so original manifest and existing commits stay valid.",
+            "files": {
+              "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker.py": {
+                "previous_sha256": "9818862e25ed76c7817c48e2b354b132d538e7a9f1e10391797db0388987621c",
+                "sha256": "9a1993431a59450bb18162070a219d715b343573fa226e2790b7a59b43c3bb30"
+              },
+              "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/run_non_r21_paper_worker_cpu.py": {
+                "previous_sha256": "8e22e11e6ba380a9c40305fc9c50204d606593549cee19a5e8c5773ec104a706",
+                "sha256": "ab1a110a18cc196db93d03875eaa3e5fa873e7a165b2749efc9fa88fa3880701"
+              },
+              "/home/lqin/Desktop/qinl/wrs/wrs/HuGroup_Qin/Regrasp_generation_project/access_paper/response_letter_2/extra_exp/paper_worker_families.py": {
+                "previous_sha256": "c49922f52b8c4aef6911ec5d0b6ade2e1fd771f55f292e97852b3c8d459a00b0",
+                "sha256": "709ee6332258e1adcc8c732976094e35135b979781b9a54f32c43b64aaa16889"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

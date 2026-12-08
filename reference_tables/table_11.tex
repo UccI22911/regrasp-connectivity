@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\begin{threeparttable}
+\caption{Paired final TCP-length differences (m).}
+\label{tab_motion_paired}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrc@{}}
+\toprule
+Start & Contrast & $n$ & Mean difference & 95\% interval\\
+\midrule
+Cold & $J_{\rm seq}$ vs. Baseline & 55 & -0.254 & [-0.364,-0.157] \\
+Cold & $J_{\rm seq}$ vs. Rand & 55 & -0.195 & [-0.275,-0.118] \\
+Cold & $J_{\rm seq}^{\lambda}$ vs. $J_{\rm seq}$ & 56 & +0.131 & [0.066,0.203] \\
+Warm & $J_{\rm seq}$ vs. Baseline & 53 & -0.214 & [-0.303,-0.130] \\
+Warm & $J_{\rm seq}$ vs. Rand & 53 & -0.168 & [-0.262,-0.089] \\
+Warm & $J_{\rm seq}^{\lambda}$ vs. $J_{\rm seq}$ & 53 & +0.097 & [0.051,0.143] \\
+\bottomrule\end{tabular*}
+\begin{tablenotes}[flushleft]\footnotesize
+\item[Note] Each contrast uses its own common successes, difference is first minus second. Bootstrap and missing-length rules follow Table~\ref{tab_trajectory_refinement}. Comparisons are exploratory, without multiplicity adjustment.
+\end{tablenotes}\end{threeparttable}
+\end{table}

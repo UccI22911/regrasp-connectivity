@@ -1,0 +1,15 @@
+\begin{table}[!htbp]\centering\begin{threeparttable}
+\caption{Paired placement-budget results: $J_{\mathrm{seq}}$ / $J_{\mathrm{seq}}^{\lambda}$ / graph pose pair success (\%).}
+\label{tab_pose_budget_paired}\scriptsize\setlength{\tabcolsep}{1.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{4}{r@{\extracolsep{0pt}\kern.2em/\kern.2em}r@{\extracolsep{0pt}\kern.2em/\kern.2em}l@{\extracolsep{\fill}}}@{}}
+\toprule
+Obj. & \multicolumn{3}{c}{1000} & \multicolumn{3}{c}{2500} & \multicolumn{3}{c}{5000} & \multicolumn{3}{c}{8000}\\\midrule
+Bt & 13.5 & 17.0 & \textbf{62.0} & 14.5 & 17.0 & \textbf{62.0} & 25.5 & 26.0 & \textbf{62.0} & 38.0 & 39.0 & \textbf{62.0}\\
+M & 7.0 & 7.0 & \textbf{10.5} & 10.0 & 10.0 & \textbf{10.5} & 10.0 & 10.0 & \textbf{10.5} & 10.0 & \textbf{10.5} & \textbf{10.5}\\
+P & 22.5 & 24.5 & \textbf{71.0} & 37.0 & 28.5 & \textbf{71.0} & 43.5 & 38.5 & \textbf{71.0} & 49.0 & 47.5 & \textbf{71.0}\\
+Pd & 3.0 & 2.0 & \textbf{4.5} & 4.0 & 3.0 & \textbf{4.5} & \textbf{4.5} & 3.5 & \textbf{4.5} & \textbf{4.5} & 4.0 & \textbf{4.5}\\
+\bottomrule\end{tabular*}
+\begin{tablenotes}[flushleft]\footnotesize
+\item[Note 1] The same 800 held-out initial--goal pose pairs (200 per object) are reused across four budgets, giving 3200 pose-pair--budget evaluations and 6400 optimized method units. All methods use the same 20-grasp pool. Bold denotes the highest displayed success in that cell. 
+\item[Note 2] Larger training sets change both the learned score and its placement representation, they do not isolate a continuous-search advantage.
+\end{tablenotes}\end{threeparttable}\end{table}

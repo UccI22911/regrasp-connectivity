@@ -1,0 +1,679 @@
+{
+  "manifest_id": "f2bbc094b5b20757fe4552d53c3a674cbc5fe1f5b0da67c287d4ce7c329aa99f",
+  "input_summary_sha256": "765bec0de001677b362dda979985cdf1b790bd0bd1b3651c2b7e4c9da4fb106b",
+  "query_paired": [
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 3,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 3,
+      "length_delta": -0.5182448107618387,
+      "query_bootstrap95": [
+        -0.8932769794860063,
+        -0.3034846490170835
+      ],
+      "refinement_available_queries": 3
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 3,
+      "a_only_success": 1,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.35008482986653455,
+      "query_bootstrap95": [
+        -0.5222518094593656,
+        -0.17791785027370355
+      ],
+      "refinement_available_queries": 3
+    },
+    {
+      "object": "bottle",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 3,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 3,
+      "length_delta": 0.2424941709883434,
+      "query_bootstrap95": [
+        -0.18061765309292954,
+        0.5555121203346278
+      ],
+      "refinement_available_queries": 3
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.2157329804539726,
+      "query_bootstrap95": [
+        -0.3034846490170835,
+        -0.1279813118908617
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.35008482986653455,
+      "query_bootstrap95": [
+        -0.5222518094593656,
+        -0.17791785027370355
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "bottle",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": 0.08598519631520118,
+      "query_bootstrap95": [
+        -0.18061765309292954,
+        0.3525880457233319
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 0,
+      "length_delta": null,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 0,
+      "length_delta": null,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "mug",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 0,
+      "length_delta": null,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 0,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 0,
+      "length_delta": null,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 0
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 0,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 0,
+      "length_delta": null,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 0
+    },
+    {
+      "object": "mug",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 0,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 0,
+      "length_delta": null,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 0
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.7990751996796572,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.530195021840415,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.045751037066633415,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.7990751996796572,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.530195021840415,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "cracker_box",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.045751037066633415,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.22189250044949038,
+      "query_bootstrap95": [
+        -0.4904038503457393,
+        0.04661884944675854
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.050689287551725526,
+      "query_bootstrap95": [
+        -0.10576832034864347,
+        0.004389745245192422
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "power_drill",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": 0.06308188840913154,
+      "query_bootstrap95": [
+        -0.05278834554941736,
+        0.17895212236768043
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.19455590315842675,
+      "query_bootstrap95": [
+        -0.43573065576361203,
+        0.04661884944675854
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.050689287551725526,
+      "query_bootstrap95": [
+        -0.10576832034864347,
+        0.004389745245192422
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "power_drill",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": 0.06308188840913154,
+      "query_bootstrap95": [
+        -0.05278834554941736,
+        0.17895212236768043
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": 0.4027427827127883,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": 0.1239853493698928,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "pitcher",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": 0.38355913402132646,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": 0.38324398429110396,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": 0.2898556791085629,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "pitcher",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 1,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 1,
+      "length_delta": -0.008859178201831241,
+      "query_bootstrap95": null,
+      "refinement_available_queries": 1
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 4,
+      "length_delta": -0.21426724364175626,
+      "query_bootstrap95": [
+        -0.28103008698441845,
+        -0.115721270580523
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 4,
+      "length_delta": -0.16563541120888547,
+      "query_bootstrap95": [
+        -0.2542276935818674,
+        -0.08494252051233231
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "chips_can",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 4,
+      "length_delta": 0.06600263798297229,
+      "query_bootstrap95": [
+        0.024534272091127574,
+        0.13401750631682008
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 4,
+      "length_delta": -0.21426724364175626,
+      "query_bootstrap95": [
+        -0.28103008698441845,
+        -0.115721270580523
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 4,
+      "length_delta": -0.1738985622798656,
+      "query_bootstrap95": [
+        -0.2628546040473989,
+        -0.08494252051233231
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "chips_can",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 4,
+      "length_delta": 0.06600263798297229,
+      "query_bootstrap95": [
+        0.024534272091127574,
+        0.13401750631682008
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.4907890536664884,
+      "query_bootstrap95": [
+        -0.933766672216134,
+        -0.047811435116842826
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.20603823791176223,
+      "query_bootstrap95": [
+        -0.22728856544516995,
+        -0.18478791037835451
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 4,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": 0.07152536091026507,
+      "query_bootstrap95": [
+        -0.0063940698212938685,
+        0.149444791641824
+      ],
+      "refinement_available_queries": 4
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.44572438447267915,
+      "query_bootstrap95": [
+        -0.8436373338285155,
+        -0.047811435116842826
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": -0.91314137035949,
+      "query_bootstrap95": [
+        -1.6414948303406254,
+        -0.18478791037835451
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "bunny_lowpoly",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 2,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 2,
+      "length_delta": 0.07152536091026507,
+      "query_bootstrap95": [
+        -0.0063940698212938685,
+        0.149444791641824
+      ],
+      "refinement_available_queries": 2
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "comparison": "J0-C",
+      "common_queries": 5,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 5,
+      "length_delta": -0.06521191935577413,
+      "query_bootstrap95": [
+        -0.3762943540189484,
+        0.13135273213918225
+      ],
+      "refinement_available_queries": 5
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "comparison": "J0-R",
+      "common_queries": 5,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 5,
+      "length_delta": 0.052450610244873144,
+      "query_bootstrap95": [
+        -0.14508464957013323,
+        0.21334576858902093
+      ],
+      "refinement_available_queries": 5
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Cold",
+      "comparison": "J-J0",
+      "common_queries": 5,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 5,
+      "length_delta": 0.11553301249031964,
+      "query_bootstrap95": [
+        -0.011202469968946138,
+        0.24796459174064264
+      ],
+      "refinement_available_queries": 5
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "comparison": "J0-C",
+      "common_queries": 5,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 5,
+      "length_delta": 0.05347910543499035,
+      "query_bootstrap95": [
+        -0.020742443597259498,
+        0.13496561865386786
+      ],
+      "refinement_available_queries": 5
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "comparison": "J0-R",
+      "common_queries": 5,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 5,
+      "length_delta": 0.08847046209825087,
+      "query_bootstrap95": [
+        -0.027281256925657037,
+        0.21374375620740343
+      ],
+      "refinement_available_queries": 5
+    },
+    {
+      "object": "big_screwer",
+      "condition": "Warm",
+      "comparison": "J-J0",
+      "common_queries": 5,
+      "a_only_success": 0,
+      "b_only_success": 0,
+      "common_success": 5,
+      "length_delta": 0.07646787920584512,
+      "query_bootstrap95": [
+        0.005212530454852082,
+        0.15191910120694296
+      ],
+      "refinement_available_queries": 5
+    }
+  ],
+  "limits": [
+    "Exploratory registered40 previously seen queries; <=5/object",
+    "Finite stochastic RRT budget is not proof of path absence",
+    "No continuous-refinement claim for missing independent beta",
+    "Joint trajectory optimization/replanning/candidate selection contributions separated in per-mid checkpoint records",
+    "No universal shortest-path, lambda optimum or physical robustness claim"
+  ]
+}

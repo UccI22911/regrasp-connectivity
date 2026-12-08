@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\begin{threeparttable}
+\caption{Verified multi-step grasp-budget results: selected-return / graph success (\%).}
+\label{tab_verified_grasp_budget}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l*{3}{r@{\extracolsep{0pt}\kern.2em/\kern.2em}l@{\extracolsep{\fill}}}@{}}
+\toprule
+Obj. & \multicolumn{2}{c}{$m=20$} & \multicolumn{2}{c}{$m=50$} & \multicolumn{2}{c}{$m=100$}\\\midrule
+Bt & 49.3 & 59.7 & 87.4 & 100.0 & 93.7 & 100.0\\
+M & 12.8 & 13.6 & 12.4 & 12.9 & 11.1 & 11.6\\
+Bn & 82.0 & 100.0 & 87.4 & 100.0 & 88.4 & 100.0\\
+P & 58.6 & 66.4 & 87.9 & 100.0 & 90.0 & 100.0\\
+Cb & 92.9 & 100.0 & 94.6 & 100.0 & 94.9 & 100.0\\
+Pi & 84.2 & 100.0 & 88.1 & 100.0 & 89.2 & 100.0\\
+Cc & 96.7 & 100.0 & 94.9 & 100.0 & 85.7 & 100.0\\
+Pd & 4.2 & 4.6 & 2.6 & 2.7 & 2.9 & 3.1\\
+\bottomrule\end{tabular*}
+\begin{tablenotes}[flushleft]\scriptsize
+\item[Note 1] Each cell uses 1000 pose pairs under that grasp pool. Pools change represented connectivity, pose pairs are not paired across pool sizes.
+\item[Note 2] The objective is the manuscript $J_{\mathrm{seq}}^{\lambda}$ with $\lambda_{\rm reg}=0.5$.
+\end{tablenotes}\end{threeparttable}
+\end{table}

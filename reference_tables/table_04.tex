@@ -1,0 +1,44 @@
+\begin{table}[!tbp]
+\centering\begin{threeparttable}
+\caption{Pooled generation, ranking and search summaries.}
+\label{tab_generation_search_summary}
+\fontsize{7}{8.4}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.04}
+\newcommand{\gentriple}[3]{\makebox[2.1em][r]{#1}\hspace{.22em}/\hspace{.22em}\makebox[1.6em][r]{#2}\hspace{.22em}/\hspace{.22em}\makebox[1.15em][r]{#3}}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X@{}}
+\toprule
+\multicolumn{4}{l}{(a) Bottleneck support, all registered queries}\\
+\midrule
+Generation & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}$ & $\mathrm{SM}$\\
+Mean $C_{\min}$ & 1.337 & \textbf{1.407} & 1.292\\
+\bottomrule\end{tabularx}
+\vspace{4pt}
+\begin{tabularx}{\linewidth}{@{}ll>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X@{}}
+\toprule
+\multicolumn{6}{l}{(b) Same-batch generation--ranking S.V. (\%)}\\
+\midrule
+Gen. & Rank. & $N=1$ & $N=2$ & $N=3$ & All\\
+\midrule
+$J_{\rm seq}$ & $J_{\rm seq}$ & 93.65 & 31.10 & 2.86 & 85.47\\
+$J_{\rm seq}$ & $J_{\rm seq}^{\lambda}$ & 89.26 & 31.13 & 2.86 & 81.64\\
+
+$J_{\rm seq}^{\lambda}$ $\star$ & $J_{\rm seq}$ & \textbf{94.80} & 45.51 & \textbf{7.69} & \textbf{88.20}\\
+$J_{\rm seq}^{\lambda}$ & $J_{\rm seq}^{\lambda}$ & 90.39 & \textbf{45.58} & \textbf{7.69} & 84.35\\
+\bottomrule\end{tabularx}
+\vspace{4pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X>{\raggedleft\arraybackslash}X@{}}
+\toprule
+\multicolumn{4}{l}{(c) Verification-driven search, ranked by $J_{\rm seq}$}\\
+\midrule
+Generation & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}$ $\star$ & $\mathrm{SM}$\\
+\midrule
+Graph-$N$ successes & \gentriple{\textbf{4758}}{\textbf{627}}{50} & \gentriple{\textbf{4758}}{\textbf{627}}{\textbf{57}} & \gentriple{\textbf{4758}}{626}{34}\\
+Returned $N$ & \gentriple{4772}{616}{47} & \gentriple{4772}{615}{55} & \gentriple{4773}{612}{33}\\
+Total successes & 5435 & \textbf{5442} & 5418\\
+Budget exhausted & 8 & 1 & 25\\
+Mean checks & 56.669 & 56.678 & 56.687\\
+\bottomrule\end{tabularx}
+\begin{tablenotes}[flushleft]\fontsize{6.6}{7.8}\selectfont
+\item SM: smooth maximum. Bold marks the highest observed value within each comparison, including ties. $C_{\min}$ includes zeros. All means weight queries equally.
+\item The $N=1,2,3$ groups contain 4758, 627 and 58 queries, respectively, totaling 5443. Triples in (c) follow this order, with aligned entries. Mean checks equal 50 times mean visited stages. Success is analytical acceptance. Paired intervals appear in Appendix~\ref{App_Controls}.
+\end{tablenotes}\end{threeparttable}
+\end{table}

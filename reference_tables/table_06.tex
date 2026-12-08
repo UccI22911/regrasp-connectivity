@@ -1,0 +1,56 @@
+\begin{table*}[!tbp]
+\centering\begin{threeparttable}
+\caption{Trajectory results on 80 eligible pose pairs, ten per object. TCP lengths are mean [95\% pose-pair bootstrap interval]. Bold marks the lowest final mean per row, including ties.}
+\label{tab_trajectory_refinement}
+\fontsize{7.5}{8.2}\selectfont\setlength{\tabcolsep}{1.6pt}\renewcommand{\arraystretch}{1.02}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrrrrcccc@{}}
+\toprule
+ & & & \multicolumn{4}{c}{Executable pose pairs $\uparrow$ ($5\to20$)} & & \multicolumn{5}{c}{TCP length (m) $\downarrow$}\\
+\cmidrule(lr){4-7}\cmidrule(lr){9-13}
+Obj. & Start & $n$ & Baseline & Rand & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}$ & $n_L$ & $L(0)$ & Baseline & Rand & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}$\\
+\midrule
+\multirow{2}{*}{Bt} & Cold & 10 & \scount{10}{10} & \scount{9}{9} & \scount{10}{10} & \scount{10}{10} & 9 & -- & \trajcell{1.878}{[1.634,2.146]} & \trajcell{1.691}{[1.480,1.911]} & \trajcell{\textbf{1.555}}{\textbf{[1.381,1.741]}} & \trajcell{1.750}{[1.535,1.983]} \\
+ & Warm & 9 & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & 9 & 3.368 & \trajcell{1.829}{[1.622,2.048]} & \trajcell{1.701}{[1.481,1.937]} & \trajcell{\textbf{1.555}}{\textbf{[1.381,1.741]}} & \trajcell{1.702}{[1.480,1.951]} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{M} & Cold & 10 & \scount{1}{1} & \scount{1}{1} & \scount{1}{1} & \scount{1}{1} & 1 & -- & \trajcell{1.445}{--} & \trajcell{1.378}{--} & \trajcell{\textbf{1.222}}{\textbf{--}} & \trajcell{1.339}{--} \\
+ & Warm & 1 & \scount{1}{1} & \scount{1}{1} & \scount{1}{1} & \scount{1}{1} & 1 & 1.655 & \trajcell{1.445}{--} & \trajcell{1.378}{--} & \trajcell{\textbf{1.222}}{\textbf{--}} & \trajcell{1.339}{--} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{Bn} & Cold & 10 & \scount{3}{4} & \scount{4}{4} & \scount{4}{4} & \scount{4}{4} & 4 & -- & \trajcell{2.723}{[2.042,3.481]} & \trajcell{2.428}{[1.972,2.885]} & \trajcell{\textbf{1.865}}{\textbf{[1.766,1.971]}} & \trajcell{2.112}{[1.837,2.387]} \\
+ & Warm & 4 & \scount{4}{4} & \scount{4}{4} & \scount{4}{4} & \scount{4}{4} & 4 & 4.993 & \trajcell{2.557}{[2.021,3.050]} & \trajcell{2.782}{[2.237,3.279]} & \trajcell{\textbf{1.865}}{\textbf{[1.766,1.971]}} & \trajcell{2.112}{[1.837,2.387]} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{P} & Cold & 10 & \scount{9}{9} & \scount{9}{10} & \scount{10}{10} & \scount{10}{10} & 9 & -- & \trajcell{1.834}{[1.659,2.029]} & \trajcell{1.898}{[1.712,2.083]} & \trajcell{1.792}{[1.684,1.898]} & \trajcell{\textbf{1.785}}{\textbf{[1.597,1.931]}} \\
+ & Warm & 9 & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & 9 & 3.244 & \trajcell{1.757}{[1.591,1.955]} & \trajcell{1.787}{[1.584,2.008]} & \trajcell{\textbf{1.749}}{\textbf{[1.608,1.882]}} & \trajcell{1.781}{[1.628,1.921]} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{Cb} & Cold & 10 & \scount{8}{8} & \scount{8}{8} & \scount{8}{8} & \scount{8}{8} & 8 & -- & \trajcell{1.665}{[1.439,1.981]} & \trajcell{1.754}{[1.558,1.981]} & \trajcell{\textbf{1.513}}{\textbf{[1.381,1.653]}} & \trajcell{1.526}{[1.381,1.654]} \\
+ & Warm & 8 & \scount{8}{8} & \scount{8}{8} & \scount{8}{8} & \scount{8}{8} & 8 & 4.900 & \trajcell{1.663}{[1.436,1.979]} & \trajcell{1.734}{[1.532,1.975]} & \trajcell{\textbf{1.513}}{\textbf{[1.381,1.653]}} & \trajcell{1.529}{[1.384,1.656]} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{Pi} & Cold & 10 & \scount{4}{4} & \scount{4}{4} & \scount{4}{4} & \scount{4}{4} & 4 & -- & \trajcell{2.383}{[1.414,4.154]} & \trajcell{2.606}{[1.363,4.673]} & \trajcell{\textbf{2.325}}{\textbf{[1.278,3.851]}} & \trajcell{2.713}{[1.204,4.813]} \\
+ & Warm & 3 & \scount{3}{3} & \scount{3}{3} & \scount{3}{3} & \scount{3}{3} & 3 & 2.126 & \trajcell{1.498}{[1.336,1.648]} & \trajcell{1.492}{[1.353,1.741]} & \trajcell{1.529}{[1.234,2.031]} & \trajcell{\textbf{1.477}}{\textbf{[1.179,2.022]}} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{Cc} & Cold & 10 & \scount{10}{10} & \scount{10}{10} & \scount{10}{10} & \scount{10}{10} & 10 & -- & \trajcell{2.065}{[1.839,2.304]} & \trajcell{1.899}{[1.688,2.078]} & \trajcell{\textbf{1.736}}{\textbf{[1.586,1.904]}} & \trajcell{1.901}{[1.723,2.091]} \\
+ & Warm & 10 & \scount{10}{10} & \scount{10}{10} & \scount{10}{10} & \scount{10}{10} & 10 & 5.074 & \trajcell{2.065}{[1.839,2.304]} & \trajcell{1.877}{[1.662,2.068]} & \trajcell{\textbf{1.736}}{\textbf{[1.586,1.904]}} & \trajcell{1.901}{[1.723,2.091]} \\
+\addlinespace[1.5pt]
+\multirow{2}{*}{Pd} & Cold & 10 & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & 9 & -- & \trajcell{1.512}{[1.326,1.695]} & \trajcell{1.399}{[1.320,1.478]} & \trajcell{\textbf{1.356}}{\textbf{[1.282,1.421]}} & \trajcell{1.416}{[1.277,1.518]} \\
+ & Warm & 9 & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & \scount{9}{9} & 9 & 2.303 & \trajcell{1.511}{[1.327,1.691]} & \trajcell{1.399}{[1.320,1.478]} & \trajcell{\textbf{1.356}}{\textbf{[1.282,1.421]}} & \trajcell{1.443}{[1.349,1.522]} \\
+\addlinespace[1.5pt]
+\midrule
+\multirow{2}{*}{All} & Cold & 80 & \scount{54}{55} & \scount{54}{55} & \scount{56}{56} & \scount{56}{56} & 54 & -- & \trajcell{1.905}{[1.745,2.094]} & \trajcell{1.841}{[1.686,2.042]} & \trajcell{\textbf{1.662}}{\textbf{[1.549,1.814]}} & \trajcell{1.786}{[1.634,1.991]} \\
+ & Warm & 53 & \scount{53}{53} & \scount{53}{53} & \scount{53}{53} & \scount{53}{53} & 53 & 3.739 & \trajcell{1.811}{[1.698,1.935]} & \trajcell{1.766}{[1.649,1.897]} & \trajcell{\textbf{1.598}}{\textbf{[1.525,1.673]}} & \trajcell{1.694}{[1.606,1.787]} \\
+\bottomrule\end{tabular*}
+\vspace{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\multicolumn{7}{l}{Mean planning calls per pose pair $\downarrow$}\\
+Start & $n$ & Calls & Baseline & Rand & $J_{\rm seq}$ & $J_{\rm seq}^{\lambda}$\\
+\midrule
+Cold & 80 & IK & 19,697.5 & 19,571.5 & 42,362.3 & 30,630.6 \\
+Cold & 80 & RRT & 1,105.6 & 1,137.7 & 2,739.1 & 1,948.8 \\
+Warm & 53 & IK & 25,809.4 & 27,119.1 & 56,187.0 & 41,760.0 \\
+Warm & 53 & RRT & 1,556.1 & 1,686.9 & 3,781.0 & 2,749.8 \\
+\bottomrule\end{tabular*}
+\begin{tablenotes}[flushleft]\fontsize{7.2}{8}\selectfont
+\item[Note 1] $n$: evaluated pose pairs, Warm requires a common executable initial path. $n_L$: four-method common successes used for all length columns. $L(0)$: mean Warm initial length.
+\item[Note 2] Intervals use 10,000 pose-pair bootstrap resamples with equal pair weights, unavailable for $n_L=1$. Failed lengths are missing.
+\item[Note 3] Success: updates $5\to20$. Calls count pair-planning IK/RRT at checkpoints 5/10/15/20, including failures, preparation, candidate-screening IK and refinement IK are excluded.
+\end{tablenotes}\end{threeparttable}
+\end{table*}
